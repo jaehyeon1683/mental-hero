@@ -1,0 +1,63 @@
+{
+  "items": [
+    {
+      "id": "gold_pack_small",
+      "name": "골드 주머니",
+      "description": "결정으로 골드 즉시 환전 (스테이지 비례)",
+      "icon": "💰",
+      "cost": 5,
+      "type": "gold_convert",
+      "stageGold": 1800
+    },
+    {
+      "id": "gold_pack_large",
+      "name": "거대 금괴",
+      "description": "큰 골드 패키지",
+      "icon": "🪙",
+      "cost": 25,
+      "type": "gold_convert",
+      "stageGold": 8000
+    },
+    {
+      "id": "free_gacha_token",
+      "name": "운명의 상자 1회권",
+      "description": "가챠 1회 즉시 사용",
+      "icon": "🎁",
+      "cost": 5,
+      "type": "free_gacha",
+      "limitPerDay": 3
+    },
+    {
+      "id": "boost_reset",
+      "name": "부스트 활력제",
+      "description": "부스트 쿨다운 즉시 리셋",
+      "icon": "⚡",
+      "cost": 8,
+      "type": "boost_reset"
+    },
+    {
+      "id": "pet_box",
+      "name": "펫 친구 상자",
+      "description": "잠긴 펫 1마리 즉시 해금 (랜덤)",
+      "icon": "🐾",
+      "cost": 30,
+      "type": "pet_unlock"
+    },
+    {
+      "id": "equipment_box",
+      "name": "장비 상자",
+      "description": "현재 챕터 epic 장비 1개 (중복 시 골드 환산)",
+      "icon": "🛡️",
+      "cost": 12,
+      "type": "equipment_box"
+    },
+    {
+      "id": "mental_potion",
+      "name": "용기의 물약",
+      "description": "멘탈 즉시 100% 회복",
+      "icon": "🧪",
+      "cost": 3,
+      "type": "mental_full"
+    }
+  ]
+}

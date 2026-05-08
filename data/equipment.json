@@ -1,0 +1,412 @@
+{
+  "armor_cloth": {
+    "id": "armor_cloth",
+    "name": "천 갑옷",
+    "slot": "armor",
+    "rarity": "common",
+    "stats": { "hp": 24, "dmgReduce": 0.06 },
+    "dropChapter": 1
+  },
+  "armor_leather": {
+    "id": "armor_leather",
+    "name": "가죽 갑옷",
+    "slot": "armor",
+    "rarity": "rare",
+    "stats": { "hp": 60, "dmgReduce": 0.10 },
+    "dropChapter": 2
+  },
+  "armor_chain": {
+    "id": "armor_chain",
+    "name": "사슬 갑옷",
+    "slot": "armor",
+    "rarity": "epic",
+    "stats": { "hp": 180, "dmgReduce": 0.15, "mentalDmgReduce": 0.10 },
+    "dropChapter": 3
+  },
+  "armor_dragon": {
+    "id": "armor_dragon",
+    "name": "용비늘 갑옷",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stats": { "hp": 500, "dmgReduce": 0.22, "mentalDmgReduce": 0.20 },
+    "dropChapter": 4
+  },
+  "ring_lucky": {
+    "id": "ring_lucky",
+    "name": "행운의 반지",
+    "slot": "accessory",
+    "rarity": "common",
+    "stats": { "crit": 0.048, "goldBonus": 0.12 },
+    "dropChapter": 1
+  },
+  "ring_critical": {
+    "id": "ring_critical",
+    "name": "치명타의 반지",
+    "slot": "accessory",
+    "rarity": "rare",
+    "stats": { "crit": 0.10, "critMul": 0.5 },
+    "dropChapter": 2
+  },
+  "ring_focus": {
+    "id": "ring_focus",
+    "name": "집중의 반지",
+    "slot": "accessory",
+    "rarity": "epic",
+    "stats": { "crit": 0.18, "critMul": 1.0, "expBonus": 0.15 },
+    "dropChapter": 3
+  },
+  "amulet_calm": {
+    "id": "amulet_calm",
+    "name": "차분함의 부적",
+    "slot": "amulet",
+    "rarity": "common",
+    "stats": { "mentalDmgReduce": 0.12 },
+    "dropChapter": 1
+  },
+  "amulet_courage": {
+    "id": "amulet_courage",
+    "name": "용기의 부적",
+    "slot": "amulet",
+    "rarity": "rare",
+    "stats": { "mentalDmgReduce": 0.20, "minMental": 10 },
+    "dropChapter": 2
+  },
+  "amulet_focus_breath": {
+    "id": "amulet_focus_breath",
+    "name": "호흡 부적",
+    "slot": "amulet",
+    "rarity": "rare",
+    "stats": { "mentalDmgReduce": 0.15, "atkBonus": 0.06 },
+    "dropChapter": 2
+  },
+  "amulet_resolve": {
+    "id": "amulet_resolve",
+    "name": "결의의 부적",
+    "slot": "amulet",
+    "rarity": "epic",
+    "stats": { "mentalDmgReduce": 0.32, "minMental": 25, "mentalRegenPerSec": 0.5 },
+    "dropChapter": 4
+  },
+  "amulet_hero_heart": {
+    "id": "amulet_hero_heart",
+    "name": "용사의 심장",
+    "slot": "amulet",
+    "rarity": "legendary",
+    "stats": { "mentalDmgReduce": 0.45, "minMental": 40, "mentalRegenPerSec": 1.2, "atkBonus": 0.20 },
+    "dropChapter": 5
+  },
+  "amulet_silent_courage": {
+    "id": "amulet_silent_courage",
+    "name": "고요한 용기의 부적",
+    "slot": "amulet",
+    "rarity": "legendary",
+    "stats": { "mentalDmgReduce": 0.40, "minMental": 30, "mentalRegenPerSec": 1.5, "crit": 0.08 },
+    "dropChapter": 5
+  },
+  "armor_soul": {
+    "id": "armor_soul",
+    "name": "영혼의 갑옷",
+    "slot": "armor",
+    "rarity": "epic",
+    "stats": { "hp": 350, "dmgReduce": 0.20, "mentalDmgReduce": 0.18 },
+    "dropChapter": 6
+  },
+  "amulet_time": {
+    "id": "amulet_time",
+    "name": "시간의 부적",
+    "slot": "amulet",
+    "rarity": "legendary",
+    "stats": { "mentalDmgReduce": 0.45, "atkBonus": 0.18, "expBonus": 0.20 },
+    "dropChapter": 7
+  },
+  "ring_infinity": {
+    "id": "ring_infinity",
+    "name": "무한의 반지",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stats": { "crit": 0.22, "critMul": 1.2, "atkBonus": 0.10, "goldBonus": 0.20 },
+    "dropChapter": 8
+  },
+  "armor_infinity": {
+    "id": "armor_infinity",
+    "name": "무한의 갑옷",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stats": { "hp": 800, "dmgReduce": 0.30, "mentalDmgReduce": 0.30 },
+    "dropChapter": 8
+  },
+  "amulet_eternal": {
+    "id": "amulet_eternal",
+    "name": "영원의 부적",
+    "slot": "amulet",
+    "rarity": "legendary",
+    "stats": { "mentalDmgReduce": 0.50, "minMental": 50, "mentalRegenPerSec": 2.0, "atkBonus": 0.25 },
+    "dropChapter": 8
+  },
+  "ring_pet_bond": {
+    "id": "ring_pet_bond",
+    "name": "교감의 반지",
+    "slot": "accessory",
+    "rarity": "rare",
+    "stats": { "atkBonus": 0.08, "goldBonus": 0.08 },
+    "dropChapter": 3
+  },
+  "armor_phoenix": {
+    "id": "armor_phoenix",
+    "name": "불사조의 갑옷",
+    "slot": "armor",
+    "rarity": "epic",
+    "stats": { "hp": 280, "dmgReduce": 0.18, "mentalDmgReduce": 0.12, "atkBonus": 0.05 },
+    "dropChapter": 5
+  },
+  "amulet_starlight": {
+    "id": "amulet_starlight",
+    "name": "별빛의 부적",
+    "slot": "amulet",
+    "rarity": "epic",
+    "stats": { "mentalDmgReduce": 0.28, "minMental": 20, "expBonus": 0.18, "crit": 0.06 },
+    "dropChapter": 6
+  },
+  "amulet_variant_hunter": {
+    "id": "amulet_variant_hunter",
+    "name": "변종 사냥꾼의 부적",
+    "slot": "amulet",
+    "rarity": "epic",
+    "stats": { "goldBonus": 0.25, "crit": 0.05, "atkBonus": 0.08 },
+    "dropChapter": 4
+  },
+  "ring_treasure": {
+    "id": "ring_treasure",
+    "name": "보물의 반지",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stats": { "goldBonus": 0.30, "expBonus": 0.20, "crit": 0.10 },
+    "dropChapter": 7
+  },
+  "armor_studded": {
+    "id": "armor_studded",
+    "name": "징 박은 갑옷",
+    "slot": "armor",
+    "rarity": "rare",
+    "stats": { "hp": 90, "dmgReduce": 0.12 },
+    "dropChapter": 2
+  },
+  "armor_plate": {
+    "id": "armor_plate",
+    "name": "판금 갑옷",
+    "slot": "armor",
+    "rarity": "epic",
+    "stats": { "hp": 240, "dmgReduce": 0.18, "atkBonus": 0.04 },
+    "dropChapter": 3
+  },
+  "armor_mythril": {
+    "id": "armor_mythril",
+    "name": "미스릴 갑옷",
+    "slot": "armor",
+    "rarity": "epic",
+    "stats": { "hp": 320, "dmgReduce": 0.20, "mentalDmgReduce": 0.10, "atkBonus": 0.06 },
+    "dropChapter": 4
+  },
+  "armor_obsidian": {
+    "id": "armor_obsidian",
+    "name": "흑요석 갑옷",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stats": { "hp": 600, "dmgReduce": 0.26, "mentalDmgReduce": 0.18, "atkBonus": 0.08 },
+    "dropChapter": 5
+  },
+  "armor_celestial": {
+    "id": "armor_celestial",
+    "name": "천상의 갑옷",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stats": { "hp": 720, "dmgReduce": 0.28, "mentalDmgReduce": 0.22, "expBonus": 0.10 },
+    "dropChapter": 6
+  },
+  "armor_void_warden": {
+    "id": "armor_void_warden",
+    "name": "공허 수호자의 갑옷",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stats": { "hp": 900, "dmgReduce": 0.32, "mentalDmgReduce": 0.28, "atkBonus": 0.12 },
+    "dropChapter": 7
+  },
+  "armor_starforge": {
+    "id": "armor_starforge",
+    "name": "별의 갑옷",
+    "slot": "armor",
+    "rarity": "legendary",
+    "stats": { "hp": 1200, "dmgReduce": 0.34, "mentalDmgReduce": 0.30, "crit": 0.10 },
+    "dropChapter": 8
+  },
+  "ring_swift": {
+    "id": "ring_swift",
+    "name": "신속의 반지",
+    "slot": "accessory",
+    "rarity": "rare",
+    "stats": { "atkBonus": 0.08, "expBonus": 0.06 },
+    "dropChapter": 2
+  },
+  "ring_giant": {
+    "id": "ring_giant",
+    "name": "거인의 반지",
+    "slot": "accessory",
+    "rarity": "epic",
+    "stats": { "atkBonus": 0.14, "crit": 0.04 },
+    "dropChapter": 3
+  },
+  "ring_silver_moon": {
+    "id": "ring_silver_moon",
+    "name": "은월의 반지",
+    "slot": "accessory",
+    "rarity": "rare",
+    "stats": { "crit": 0.08, "mentalDmgReduce": 0.08 },
+    "dropChapter": 4
+  },
+  "ring_dragon": {
+    "id": "ring_dragon",
+    "name": "용의 반지",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stats": { "atkBonus": 0.18, "crit": 0.12, "critMul": 0.6 },
+    "dropChapter": 5
+  },
+  "ring_void": {
+    "id": "ring_void",
+    "name": "공허의 반지",
+    "slot": "accessory",
+    "rarity": "legendary",
+    "stats": { "crit": 0.20, "critMul": 1.0, "atkBonus": 0.12, "expBonus": 0.15 },
+    "dropChapter": 7
+  },
+  "ring_starlit": {
+    "id": "ring_starlit",
+    "name": "별빛 반지",
+    "slot": "accessory",
+    "rarity": "epic",
+    "stats": { "crit": 0.14, "atkBonus": 0.08, "goldBonus": 0.10 },
+    "dropChapter": 6
+  },
+  "amulet_speed": {
+    "id": "amulet_speed",
+    "name": "속도의 부적",
+    "slot": "amulet",
+    "rarity": "rare",
+    "stats": { "atkBonus": 0.07, "expBonus": 0.10 },
+    "dropChapter": 1
+  },
+  "amulet_wisdom": {
+    "id": "amulet_wisdom",
+    "name": "지혜의 부적",
+    "slot": "amulet",
+    "rarity": "epic",
+    "stats": { "expBonus": 0.25, "mentalRegenPerSec": 0.4 },
+    "dropChapter": 3
+  },
+  "amulet_warrior": {
+    "id": "amulet_warrior",
+    "name": "전사의 부적",
+    "slot": "amulet",
+    "rarity": "epic",
+    "stats": { "atkBonus": 0.18, "mentalDmgReduce": 0.10 },
+    "dropChapter": 5
+  },
+  "amulet_phoenix_heart": {
+    "id": "amulet_phoenix_heart",
+    "name": "불사조의 심장",
+    "slot": "amulet",
+    "rarity": "legendary",
+    "stats": { "mentalDmgReduce": 0.40, "minMental": 35, "atkBonus": 0.18, "mentalRegenPerSec": 1.0 },
+    "dropChapter": 6
+  },
+  "amulet_balance": {
+    "id": "amulet_balance",
+    "name": "균형의 부적",
+    "slot": "amulet",
+    "rarity": "rare",
+    "stats": { "atkBonus": 0.08, "goldBonus": 0.08, "crit": 0.04 },
+    "dropChapter": 4
+  },
+  "amulet_serenity": {
+    "id": "amulet_serenity",
+    "name": "평온의 부적",
+    "slot": "amulet",
+    "rarity": "epic",
+    "stats": { "mentalDmgReduce": 0.30, "minMental": 25, "mentalRegenPerSec": 0.8, "expBonus": 0.10 },
+    "dropChapter": 7
+  },
+  "amulet_endless": {
+    "id": "amulet_endless",
+    "name": "끝없는 부적",
+    "slot": "amulet",
+    "rarity": "legendary",
+    "stats": { "mentalDmgReduce": 0.55, "minMental": 60, "mentalRegenPerSec": 2.5, "atkBonus": 0.30, "crit": 0.10 },
+    "dropChapter": 8
+  },
+  "armor_dimension":   { "id": "armor_dimension",   "name": "차원의 갑옷",     "slot": "armor",     "rarity": "legendary", "stats": { "hp": 1500, "dmgReduce": 0.36, "mentalDmgReduce": 0.32, "atkBonus": 0.10 }, "dropChapter": 9 },
+  "armor_forgotten":   { "id": "armor_forgotten",   "name": "망각의 갑옷",     "slot": "armor",     "rarity": "legendary", "stats": { "hp": 2000, "dmgReduce": 0.38, "mentalDmgReduce": 0.34, "expBonus": 0.15 }, "dropChapter": 10 },
+  "armor_nebula":      { "id": "armor_nebula",      "name": "성운의 갑옷",     "slot": "armor",     "rarity": "legendary", "stats": { "hp": 2800, "dmgReduce": 0.40, "mentalDmgReduce": 0.36, "crit": 0.12 }, "dropChapter": 11 },
+  "armor_creator":     { "id": "armor_creator",     "name": "창조주의 갑옷",   "slot": "armor",     "rarity": "legendary", "stats": { "hp": 4000, "dmgReduce": 0.45, "mentalDmgReduce": 0.40, "atkBonus": 0.18, "crit": 0.10 }, "dropChapter": 12 },
+  "armor_guardian":    { "id": "armor_guardian",    "name": "수호자의 갑옷",   "slot": "armor",     "rarity": "epic",      "stats": { "hp": 380, "dmgReduce": 0.22, "mentalDmgReduce": 0.16 }, "dropChapter": 5 },
+  "armor_iron_clad":   { "id": "armor_iron_clad",   "name": "철벽 갑옷",       "slot": "armor",     "rarity": "rare",      "stats": { "hp": 130, "dmgReduce": 0.14 }, "dropChapter": 3 },
+  "armor_silken":      { "id": "armor_silken",      "name": "비단 갑옷",       "slot": "armor",     "rarity": "rare",      "stats": { "hp": 80, "dmgReduce": 0.10, "mentalDmgReduce": 0.08 }, "dropChapter": 2 },
+  "ring_dimension":    { "id": "ring_dimension",    "name": "차원의 반지",     "slot": "accessory", "rarity": "legendary", "stats": { "crit": 0.22, "critMul": 1.4, "atkBonus": 0.14 }, "dropChapter": 9 },
+  "ring_eternal":      { "id": "ring_eternal",      "name": "영원의 반지",     "slot": "accessory", "rarity": "legendary", "stats": { "crit": 0.25, "critMul": 1.6, "atkBonus": 0.18, "goldBonus": 0.20 }, "dropChapter": 10 },
+  "ring_galaxy":       { "id": "ring_galaxy",       "name": "은하의 반지",     "slot": "accessory", "rarity": "legendary", "stats": { "crit": 0.30, "critMul": 1.8, "atkBonus": 0.22, "expBonus": 0.20 }, "dropChapter": 11 },
+  "ring_creator":      { "id": "ring_creator",      "name": "창조주의 반지",   "slot": "accessory", "rarity": "legendary", "stats": { "crit": 0.35, "critMul": 2.0, "atkBonus": 0.30, "goldBonus": 0.30, "expBonus": 0.25 }, "dropChapter": 12 },
+  "ring_iron":         { "id": "ring_iron",         "name": "철의 반지",       "slot": "accessory", "rarity": "common",    "stats": { "atkBonus": 0.04, "hp": 30 }, "dropChapter": 1 },
+  "ring_emerald":      { "id": "ring_emerald",      "name": "에메랄드 반지",   "slot": "accessory", "rarity": "rare",      "stats": { "expBonus": 0.12, "atkBonus": 0.05 }, "dropChapter": 2 },
+  "ring_topaz":        { "id": "ring_topaz",        "name": "토파즈 반지",     "slot": "accessory", "rarity": "epic",      "stats": { "goldBonus": 0.20, "expBonus": 0.10 }, "dropChapter": 4 },
+  "amulet_dimension":  { "id": "amulet_dimension",  "name": "차원의 부적",     "slot": "amulet",    "rarity": "legendary", "stats": { "mentalDmgReduce": 0.55, "minMental": 50, "mentalRegenPerSec": 2.0, "atkBonus": 0.22 }, "dropChapter": 9 },
+  "amulet_forgotten":  { "id": "amulet_forgotten",  "name": "망각의 부적",     "slot": "amulet",    "rarity": "legendary", "stats": { "mentalDmgReduce": 0.60, "minMental": 60, "expBonus": 0.30 }, "dropChapter": 10 },
+  "amulet_nebula":     { "id": "amulet_nebula",     "name": "성운의 부적",     "slot": "amulet",    "rarity": "legendary", "stats": { "mentalDmgReduce": 0.62, "minMental": 65, "atkBonus": 0.25, "crit": 0.12 }, "dropChapter": 11 },
+  "amulet_creator":    { "id": "amulet_creator",    "name": "창조주의 부적",   "slot": "amulet",    "rarity": "legendary", "stats": { "mentalDmgReduce": 0.70, "minMental": 80, "mentalRegenPerSec": 3.0, "atkBonus": 0.35, "crit": 0.15 }, "dropChapter": 12 },
+  "amulet_iron_will":  { "id": "amulet_iron_will",  "name": "강철 의지의 부적", "slot": "amulet",   "rarity": "rare",      "stats": { "mentalDmgReduce": 0.18, "atkBonus": 0.06 }, "dropChapter": 3 },
+  "amulet_traveler":   { "id": "amulet_traveler",   "name": "여행자의 부적",   "slot": "amulet",    "rarity": "common",    "stats": { "mentalDmgReduce": 0.06, "expBonus": 0.06 }, "dropChapter": 1 },
+  "armor_eden":        { "id": "armor_eden",        "name": "에덴의 갑옷",     "slot": "armor",     "rarity": "legendary", "stats": { "hp": 5500, "dmgReduce": 0.48, "mentalDmgReduce": 0.42, "atkBonus": 0.20, "expBonus": 0.10 }, "dropChapter": 13 },
+  "armor_deity":       { "id": "armor_deity",       "name": "신을 죽인 자의 갑옷", "slot": "armor", "rarity": "legendary", "stats": { "hp": 7800, "dmgReduce": 0.50, "mentalDmgReduce": 0.45, "atkBonus": 0.25, "crit": 0.10 }, "dropChapter": 14 },
+  "armor_chrono":      { "id": "armor_chrono",      "name": "시간의 갑옷",     "slot": "armor",     "rarity": "legendary", "stats": { "hp": 11000, "dmgReduce": 0.52, "mentalDmgReduce": 0.48, "atkBonus": 0.30, "expBonus": 0.20 }, "dropChapter": 15 },
+  "armor_oneness":     { "id": "armor_oneness",     "name": "일자(一者)의 갑옷", "slot": "armor",   "rarity": "legendary", "stats": { "hp": 16000, "dmgReduce": 0.55, "mentalDmgReduce": 0.50, "atkBonus": 0.40, "crit": 0.15 }, "dropChapter": 16 },
+  "ring_eden":         { "id": "ring_eden",         "name": "에덴의 반지",     "slot": "accessory", "rarity": "legendary", "stats": { "crit": 0.40, "critMul": 2.2, "atkBonus": 0.35, "goldBonus": 0.35 }, "dropChapter": 13 },
+  "ring_deity":        { "id": "ring_deity",        "name": "신을 죽인 자의 반지", "slot": "accessory", "rarity": "legendary", "stats": { "crit": 0.45, "critMul": 2.5, "atkBonus": 0.42 }, "dropChapter": 14 },
+  "ring_chrono":       { "id": "ring_chrono",       "name": "시간의 반지",     "slot": "accessory", "rarity": "legendary", "stats": { "crit": 0.50, "critMul": 2.8, "atkBonus": 0.50, "expBonus": 0.30 }, "dropChapter": 15 },
+  "ring_oneness":      { "id": "ring_oneness",      "name": "일자의 반지",     "slot": "accessory", "rarity": "legendary", "stats": { "crit": 0.55, "critMul": 3.2, "atkBonus": 0.60, "goldBonus": 0.50, "expBonus": 0.40 }, "dropChapter": 16 },
+  "amulet_eden":       { "id": "amulet_eden",       "name": "에덴의 부적",     "slot": "amulet",    "rarity": "legendary", "stats": { "mentalDmgReduce": 0.75, "minMental": 90, "mentalRegenPerSec": 3.5, "atkBonus": 0.40 }, "dropChapter": 13 },
+  "amulet_deity":      { "id": "amulet_deity",      "name": "신을 죽인 자의 부적", "slot": "amulet", "rarity": "legendary", "stats": { "mentalDmgReduce": 0.80, "minMental": 95, "mentalRegenPerSec": 4.0, "atkBonus": 0.50, "crit": 0.18 }, "dropChapter": 14 },
+  "amulet_chrono":     { "id": "amulet_chrono",     "name": "시간의 부적",     "slot": "amulet",    "rarity": "legendary", "stats": { "mentalDmgReduce": 0.85, "minMental": 100, "mentalRegenPerSec": 4.5, "atkBonus": 0.60, "expBonus": 0.40 }, "dropChapter": 15 },
+  "amulet_oneness":    { "id": "amulet_oneness",    "name": "일자의 부적",     "slot": "amulet",    "rarity": "legendary", "stats": { "mentalDmgReduce": 0.85, "minMental": 100, "mentalRegenPerSec": 5.0, "atkBonus": 0.75, "crit": 0.25, "goldBonus": 0.50 }, "dropChapter": 16 },
+  "armor_padded":      { "id": "armor_padded",      "name": "패딩 갑옷",       "slot": "armor",     "rarity": "common",    "stats": { "hp": 50, "dmgReduce": 0.08 }, "dropChapter": 2 },
+  "armor_brigantine":  { "id": "armor_brigantine",  "name": "브리간틴",        "slot": "armor",     "rarity": "rare",      "stats": { "hp": 110, "dmgReduce": 0.13, "atkBonus": 0.04 }, "dropChapter": 3 },
+  "ring_silver":       { "id": "ring_silver",       "name": "은반지",          "slot": "accessory", "rarity": "common",    "stats": { "crit": 0.04, "expBonus": 0.05 }, "dropChapter": 1 },
+  "ring_gold":         { "id": "ring_gold",         "name": "금반지",          "slot": "accessory", "rarity": "rare",      "stats": { "goldBonus": 0.15, "crit": 0.04 }, "dropChapter": 2 },
+  "ring_amethyst":     { "id": "ring_amethyst",     "name": "자수정 반지",     "slot": "accessory", "rarity": "epic",      "stats": { "expBonus": 0.18, "atkBonus": 0.07, "crit": 0.05 }, "dropChapter": 5 },
+  "ring_ruby":         { "id": "ring_ruby",         "name": "루비 반지",       "slot": "accessory", "rarity": "epic",      "stats": { "atkBonus": 0.16, "crit": 0.07 }, "dropChapter": 6 },
+  "amulet_clarity":    { "id": "amulet_clarity",    "name": "명료함의 부적",   "slot": "amulet",    "rarity": "common",    "stats": { "expBonus": 0.08 }, "dropChapter": 1 },
+  "amulet_endurance":  { "id": "amulet_endurance",  "name": "인내의 부적",     "slot": "amulet",    "rarity": "rare",      "stats": { "mentalDmgReduce": 0.16, "minMental": 12 }, "dropChapter": 2 },
+  "amulet_focus_v2":   { "id": "amulet_focus_v2",   "name": "집중의 부적 II",  "slot": "amulet",    "rarity": "epic",      "stats": { "crit": 0.16, "atkBonus": 0.10, "expBonus": 0.08 }, "dropChapter": 4 },
+  "amulet_void_eye":   { "id": "amulet_void_eye",   "name": "공허의 눈 부적",  "slot": "amulet",    "rarity": "epic",      "stats": { "crit": 0.20, "atkBonus": 0.12 }, "dropChapter": 7 },
+  "armor_multiverse":  { "id": "armor_multiverse",  "name": "다중우주 갑옷",   "slot": "armor",     "rarity": "legendary", "stats": { "hp": 22000, "dmgReduce": 0.58, "mentalDmgReduce": 0.55, "atkBonus": 0.50, "crit": 0.20 }, "dropChapter": 17 },
+  "armor_author":      { "id": "armor_author",      "name": "저자의 갑옷",     "slot": "armor",     "rarity": "legendary", "stats": { "hp": 32000, "dmgReduce": 0.60, "mentalDmgReduce": 0.58, "atkBonus": 0.65, "expBonus": 0.40 }, "dropChapter": 18 },
+  "armor_truth":       { "id": "armor_truth",       "name": "진리의 갑옷",     "slot": "armor",     "rarity": "legendary", "stats": { "hp": 48000, "dmgReduce": 0.62, "mentalDmgReduce": 0.60, "atkBonus": 0.80, "crit": 0.25 }, "dropChapter": 19 },
+  "armor_source":      { "id": "armor_source",      "name": "근원의 갑옷",     "slot": "armor",     "rarity": "legendary", "stats": { "hp": 80000, "dmgReduce": 0.65, "mentalDmgReduce": 0.65, "atkBonus": 1.00, "crit": 0.30, "goldBonus": 0.50 }, "dropChapter": 20 },
+  "ring_multiverse":   { "id": "ring_multiverse",   "name": "다중우주 반지",   "slot": "accessory", "rarity": "legendary", "stats": { "crit": 0.65, "critMul": 3.5, "atkBonus": 0.70, "goldBonus": 0.50 }, "dropChapter": 17 },
+  "ring_author":       { "id": "ring_author",       "name": "저자의 반지",     "slot": "accessory", "rarity": "legendary", "stats": { "crit": 0.70, "critMul": 3.8, "atkBonus": 0.85, "expBonus": 0.50 }, "dropChapter": 18 },
+  "ring_truth":        { "id": "ring_truth",        "name": "진리의 반지",     "slot": "accessory", "rarity": "legendary", "stats": { "crit": 0.75, "critMul": 4.0, "atkBonus": 1.00, "goldBonus": 0.60 }, "dropChapter": 19 },
+  "ring_source":       { "id": "ring_source",       "name": "근원의 반지",     "slot": "accessory", "rarity": "legendary", "stats": { "crit": 0.80, "critMul": 4.5, "atkBonus": 1.20, "goldBonus": 0.80, "expBonus": 0.70 }, "dropChapter": 20 },
+  "amulet_multiverse": { "id": "amulet_multiverse", "name": "다중우주 부적",   "slot": "amulet",    "rarity": "legendary", "stats": { "mentalDmgReduce": 0.85, "minMental": 100, "mentalRegenPerSec": 6.0, "atkBonus": 0.90, "crit": 0.30 }, "dropChapter": 17 },
+  "amulet_author":     { "id": "amulet_author",     "name": "저자의 부적",     "slot": "amulet",    "rarity": "legendary", "stats": { "mentalDmgReduce": 0.85, "minMental": 100, "mentalRegenPerSec": 7.0, "atkBonus": 1.10, "expBonus": 0.50 }, "dropChapter": 18 },
+  "amulet_truth":      { "id": "amulet_truth",      "name": "진리의 부적",     "slot": "amulet",    "rarity": "legendary", "stats": { "mentalDmgReduce": 0.90, "minMental": 100, "mentalRegenPerSec": 8.0, "atkBonus": 1.30, "crit": 0.35 }, "dropChapter": 19 },
+  "amulet_source":     { "id": "amulet_source",     "name": "근원의 부적",     "slot": "amulet",    "rarity": "legendary", "stats": { "mentalDmgReduce": 0.90, "minMental": 100, "mentalRegenPerSec": 10.0, "atkBonus": 1.50, "crit": 0.40, "goldBonus": 0.80 }, "dropChapter": 20 },
+  "armor_dawn":        { "id": "armor_dawn",        "name": "여명의 갑옷",     "slot": "armor",     "rarity": "epic",      "stats": { "hp": 800, "dmgReduce": 0.24, "atkBonus": 0.10, "expBonus": 0.10 }, "dropChapter": 7 },
+  "armor_dusk":        { "id": "armor_dusk",        "name": "황혼의 갑옷",     "slot": "armor",     "rarity": "epic",      "stats": { "hp": 1500, "dmgReduce": 0.28, "mentalDmgReduce": 0.20, "atkBonus": 0.12 }, "dropChapter": 10 },
+  "armor_hellfire":    { "id": "armor_hellfire",    "name": "지옥불 갑옷",     "slot": "armor",     "rarity": "legendary", "stats": { "hp": 4000, "dmgReduce": 0.32, "atkBonus": 0.30, "crit": 0.10 }, "dropChapter": 13 },
+  "armor_glacial":     { "id": "armor_glacial",     "name": "빙하 갑옷",       "slot": "armor",     "rarity": "legendary", "stats": { "hp": 6000, "dmgReduce": 0.40, "mentalDmgReduce": 0.35, "atkBonus": 0.20 }, "dropChapter": 15 },
+  "ring_dawn":         { "id": "ring_dawn",         "name": "여명의 반지",     "slot": "accessory", "rarity": "epic",      "stats": { "crit": 0.18, "atkBonus": 0.10, "expBonus": 0.10 }, "dropChapter": 7 },
+  "ring_blood":        { "id": "ring_blood",        "name": "혈룬의 반지",     "slot": "accessory", "rarity": "epic",      "stats": { "atkBonus": 0.20, "crit": 0.10 }, "dropChapter": 9 },
+  "ring_celestial":    { "id": "ring_celestial",    "name": "천상의 반지",     "slot": "accessory", "rarity": "legendary", "stats": { "crit": 0.30, "critMul": 1.5, "atkBonus": 0.20, "goldBonus": 0.20 }, "dropChapter": 12 },
+  "ring_phantom":      { "id": "ring_phantom",      "name": "환영의 반지",     "slot": "accessory", "rarity": "legendary", "stats": { "crit": 0.40, "critMul": 2.0, "atkBonus": 0.30 }, "dropChapter": 16 },
+  "amulet_dawn":       { "id": "amulet_dawn",       "name": "여명의 부적",     "slot": "amulet",    "rarity": "epic",      "stats": { "mentalDmgReduce": 0.20, "atkBonus": 0.12, "expBonus": 0.10 }, "dropChapter": 7 },
+  "amulet_thunder":    { "id": "amulet_thunder",    "name": "뇌신의 부적",     "slot": "amulet",    "rarity": "legendary", "stats": { "atkBonus": 0.40, "crit": 0.15 }, "dropChapter": 11 },
+  "amulet_void_lord":  { "id": "amulet_void_lord",  "name": "공허 군주의 부적","slot": "amulet",    "rarity": "legendary", "stats": { "mentalDmgReduce": 0.65, "minMental": 70, "mentalRegenPerSec": 3.5, "atkBonus": 0.50 }, "dropChapter": 14 },
+  "amulet_zenith":     { "id": "amulet_zenith",     "name": "정점의 부적",     "slot": "amulet",    "rarity": "legendary", "stats": { "mentalDmgReduce": 0.80, "minMental": 100, "mentalRegenPerSec": 5.0, "atkBonus": 0.80, "crit": 0.30 }, "dropChapter": 18 }
+}

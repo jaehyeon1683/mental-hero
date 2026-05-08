@@ -1,0 +1,11 @@
+{
+  "cycle": [
+    { "day": 1, "name": "환영합니다",       "reward": { "gold": 500 } },
+    { "day": 2, "name": "두 번째 만남",     "reward": { "gold": 1500 } },
+    { "day": 3, "name": "꾸준함의 시작",   "reward": { "crystals": 1, "gold": 2500 } },
+    { "day": 4, "name": "익숙해짐",         "reward": { "gold": 5000 } },
+    { "day": 5, "name": "동행의 즐거움",   "reward": { "crystals": 2, "gold": 9000 } },
+    { "day": 6, "name": "충실한 동반자",   "reward": { "crystals": 1, "gold": 18000 } },
+    { "day": 7, "name": "🎉 7일 연속!",     "reward": { "crystals": 8, "gold": 48000 } }
+  ]
+}

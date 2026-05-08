@@ -1,0 +1,363 @@
+{
+  "list": [
+    {
+      "id": "kill_100",
+      "name": "첫 100",
+      "description": "통산 100마리 처치",
+      "stat": "totalKills",
+      "target": 100,
+      "reward": { "crystals": 2, "gold": 600 }
+    },
+    {
+      "id": "kill_1k",
+      "name": "노련한 사냥꾼",
+      "description": "통산 1,000마리 처치",
+      "stat": "totalKills",
+      "target": 1000,
+      "reward": { "crystals": 5, "gold": 5000 }
+    },
+    {
+      "id": "kill_10k",
+      "name": "전설의 사냥꾼",
+      "description": "통산 10,000마리 처치",
+      "stat": "totalKills",
+      "target": 10000,
+      "reward": { "crystals": 20, "gold": 50000 }
+    },
+    {
+      "id": "boss_5",
+      "name": "보스 슬레이어",
+      "description": "통산 보스 5회 처치",
+      "stat": "totalBossKills",
+      "target": 5,
+      "reward": { "crystals": 2, "gold": 2000 }
+    },
+    {
+      "id": "boss_25",
+      "name": "보스 사냥꾼",
+      "description": "통산 보스 25회 처치",
+      "stat": "totalBossKills",
+      "target": 25,
+      "reward": { "crystals": 10, "gold": 20000 }
+    },
+    {
+      "id": "boss_100",
+      "name": "보스 헌터의 정점",
+      "description": "통산 보스 100회 처치",
+      "stat": "totalBossKills",
+      "target": 100,
+      "reward": { "crystals": 40, "gold": 200000 }
+    },
+    {
+      "id": "gold_10k",
+      "name": "재물 모으기",
+      "description": "통산 10,000 골드 획득",
+      "stat": "totalGold",
+      "target": 10000,
+      "reward": { "crystals": 1, "gold": 1000 }
+    },
+    {
+      "id": "gold_1m",
+      "name": "백만장자",
+      "description": "통산 1,000,000 골드 획득",
+      "stat": "totalGold",
+      "target": 1000000,
+      "reward": { "crystals": 15, "gold": 100000 }
+    },
+    {
+      "id": "gold_100m",
+      "name": "왕국의 부",
+      "description": "통산 100,000,000 골드 획득",
+      "stat": "totalGold",
+      "target": 100000000,
+      "reward": { "crystals": 60, "gold": 5000000 }
+    },
+    {
+      "id": "stage_30",
+      "name": "환생 자격",
+      "description": "최고 스테이지 30 도달",
+      "stat": "deepestStage",
+      "target": 30,
+      "reward": { "crystals": 3, "gold": 3000 }
+    },
+    {
+      "id": "stage_100",
+      "name": "화산 정복",
+      "description": "최고 스테이지 100 도달",
+      "stat": "deepestStage",
+      "target": 100,
+      "reward": { "crystals": 12, "gold": 30000 }
+    },
+    {
+      "id": "stage_200",
+      "name": "끝없는 모험",
+      "description": "최고 스테이지 200 도달",
+      "stat": "deepestStage",
+      "target": 200,
+      "reward": { "crystals": 35, "gold": 200000 }
+    },
+    {
+      "id": "damage_1m",
+      "name": "압도적 화력",
+      "description": "통산 1,000,000 데미지",
+      "stat": "totalDamage",
+      "target": 1000000,
+      "reward": { "crystals": 4, "gold": 4000 }
+    },
+    {
+      "id": "damage_100m",
+      "name": "재앙의 일격",
+      "description": "통산 100,000,000 데미지",
+      "stat": "totalDamage",
+      "target": 100000000,
+      "reward": { "crystals": 18, "gold": 60000 }
+    },
+    {
+      "id": "encourage_50",
+      "name": "끊임없는 응원",
+      "description": "격려 50회",
+      "stat": "encourageCount",
+      "target": 50,
+      "reward": { "crystals": 1, "gold": 800 }
+    },
+    {
+      "id": "encourage_500",
+      "name": "내면의 동반자",
+      "description": "격려 500회",
+      "stat": "encourageCount",
+      "target": 500,
+      "reward": { "crystals": 8, "gold": 12000 }
+    },
+    {
+      "id": "rebirth_1",
+      "name": "다시 시작",
+      "description": "환생 1회",
+      "stat": "rebirthCount",
+      "target": 1,
+      "reward": { "crystals": 5, "gold": 5000 }
+    },
+    {
+      "id": "rebirth_5",
+      "name": "익숙해진 환생",
+      "description": "환생 5회",
+      "stat": "rebirthCount",
+      "target": 5,
+      "reward": { "crystals": 24, "gold": 36000 }
+    },
+    {
+      "id": "rebirth_20",
+      "name": "환생의 달인",
+      "description": "환생 20회",
+      "stat": "rebirthCount",
+      "target": 20,
+      "reward": { "crystals": 80, "gold": 200000 }
+    },
+    {
+      "id": "playtime_1h",
+      "name": "한 시간의 모험",
+      "description": "총 플레이 1시간",
+      "stat": "playtimeSec",
+      "target": 3600,
+      "reward": { "crystals": 1, "gold": 500 }
+    },
+    {
+      "id": "playtime_10h",
+      "name": "익숙한 동반자",
+      "description": "총 플레이 10시간",
+      "stat": "playtimeSec",
+      "target": 36000,
+      "reward": { "crystals": 5, "gold": 5000 }
+    },
+    {
+      "id": "playtime_50h",
+      "name": "마음 깊이 새겨진 여정",
+      "description": "총 플레이 50시간",
+      "stat": "playtimeSec",
+      "target": 180000,
+      "reward": { "crystals": 25, "gold": 50000 }
+    },
+    {
+      "id": "flee_avoid_1",
+      "name": "용기의 증명",
+      "description": "한 번도 도망 안 가고 보스 처치",
+      "stat": "totalBossKills",
+      "target": 1,
+      "condition": "fleeCount==0",
+      "reward": { "crystals": 3, "gold": 2000 }
+    },
+    {
+      "id": "demon_king_1",
+      "name": "마왕 처치자",
+      "description": "마왕(스테이지 110) 1회 처치",
+      "stat": "deepestStage",
+      "target": 110,
+      "reward": { "crystals": 30, "gold": 100000 }
+    },
+    {
+      "id": "kill_50k",
+      "name": "끝없는 사냥",
+      "description": "통산 50,000마리 처치",
+      "stat": "totalKills",
+      "target": 50000,
+      "reward": { "crystals": 50, "gold": 200000 }
+    },
+    {
+      "id": "boss_500",
+      "name": "보스 학살자",
+      "description": "통산 보스 500회 처치",
+      "stat": "totalBossKills",
+      "target": 500,
+      "reward": { "crystals": 100, "gold": 500000 }
+    },
+    {
+      "id": "gold_1b",
+      "name": "왕국의 군주",
+      "description": "통산 10억 골드",
+      "stat": "totalGold",
+      "target": 1000000000,
+      "reward": { "crystals": 120, "gold": 10000000 }
+    },
+    {
+      "id": "stage_500",
+      "name": "심연의 끝",
+      "description": "최고 스테이지 500 도달",
+      "stat": "deepestStage",
+      "target": 500,
+      "reward": { "crystals": 80, "gold": 1000000 }
+    },
+    {
+      "id": "stage_1000",
+      "name": "무한의 정점",
+      "description": "최고 스테이지 1000 도달",
+      "stat": "deepestStage",
+      "target": 1000,
+      "reward": { "crystals": 200, "gold": 5000000 }
+    },
+    {
+      "id": "rebirth_50",
+      "name": "환생의 영원",
+      "description": "환생 50회",
+      "stat": "rebirthCount",
+      "target": 50,
+      "reward": { "crystals": 200, "gold": 1000000 }
+    },
+    {
+      "id": "damage_1b",
+      "name": "초월적 위력",
+      "description": "통산 10억 데미지",
+      "stat": "totalDamage",
+      "target": 1000000000,
+      "reward": { "crystals": 50, "gold": 300000 }
+    },
+    {
+      "id": "encourage_2k",
+      "name": "끝없는 격려",
+      "description": "격려 2000회",
+      "stat": "encourageCount",
+      "target": 2000,
+      "reward": { "crystals": 25, "gold": 50000 }
+    },
+    {
+      "id": "playtime_100h",
+      "name": "동행한 백 시간",
+      "description": "총 플레이 100시간",
+      "stat": "playtimeSec",
+      "target": 360000,
+      "reward": { "crystals": 60, "gold": 200000 }
+    },
+    {
+      "id": "playtime_500h",
+      "name": "운명을 함께한 자",
+      "description": "총 플레이 500시간",
+      "stat": "playtimeSec",
+      "target": 1800000,
+      "reward": { "crystals": 200, "gold": 1500000 }
+    },
+    {
+      "id": "true_demon_king",
+      "name": "진실의 마왕 처치",
+      "description": "진(眞) 마왕 처치 (스테이지 320 도달)",
+      "stat": "deepestStage",
+      "target": 320,
+      "reward": { "crystals": 150, "gold": 2000000 }
+    },
+    {
+      "id": "kill_100k",
+      "name": "전설의 사냥꾼",
+      "description": "통산 100,000마리 처치",
+      "stat": "totalKills",
+      "target": 100000,
+      "reward": { "crystals": 80, "gold": 800000 }
+    },
+    { "id": "kill_500k",       "name": "광란의 학살자",     "description": "통산 500,000마리 처치",   "stat": "totalKills",       "target": 500000,    "reward": { "crystals": 200, "gold": 4000000 } },
+    { "id": "kill_1m",         "name": "백만의 사냥꾼",     "description": "통산 1,000,000마리 처치", "stat": "totalKills",       "target": 1000000,   "reward": { "crystals": 500, "gold": 10000000 } },
+    { "id": "boss_250",        "name": "보스 마스터",       "description": "통산 보스 250회 처치",    "stat": "totalBossKills",   "target": 250,       "reward": { "crystals": 100, "gold": 1000000 } },
+    { "id": "boss_1000",       "name": "보스의 종결자",     "description": "통산 보스 1,000회 처치",  "stat": "totalBossKills",   "target": 1000,      "reward": { "crystals": 400, "gold": 8000000 } },
+    { "id": "gold_10b",        "name": "100억의 부자",      "description": "통산 골드 100억 획득",     "stat": "totalGold",        "target": 10000000000, "reward": { "crystals": 300, "gold": 0 } },
+    { "id": "gold_1t",         "name": "조 단위 자산가",    "description": "통산 골드 1조 획득",       "stat": "totalGold",        "target": 1000000000000, "reward": { "crystals": 1000, "gold": 0 } },
+    { "id": "damage_10b",      "name": "100억 데미지",      "description": "통산 데미지 100억",        "stat": "totalDamage",      "target": 10000000000, "reward": { "crystals": 200, "gold": 0 } },
+    { "id": "damage_1t",       "name": "조 단위 파괴력",    "description": "통산 데미지 1조",          "stat": "totalDamage",      "target": 1000000000000, "reward": { "crystals": 800, "gold": 0 } },
+    { "id": "stage_500",       "name": "별의 무덤 탐험가",  "description": "최고 스테이지 500 도달",   "stat": "deepestStage",     "target": 500,       "reward": { "crystals": 200, "gold": 3000000 } },
+    { "id": "stage_700",       "name": "은하 정복자",       "description": "최고 스테이지 700 도달",   "stat": "deepestStage",     "target": 700,       "reward": { "crystals": 300, "gold": 6000000 } },
+    { "id": "stage_1000",      "name": "우주의 끝에서",     "description": "최고 스테이지 1000 도달",  "stat": "deepestStage",     "target": 1000,      "reward": { "crystals": 500, "gold": 12000000 } },
+    { "id": "stage_2000",      "name": "끝없는 여행",       "description": "최고 스테이지 2000 도달",  "stat": "deepestStage",     "target": 2000,      "reward": { "crystals": 800, "gold": 30000000 } },
+    { "id": "rebirth_15",      "name": "환생의 마스터",     "description": "환생 15회",                "stat": "rebirthCount",     "target": 15,        "reward": { "crystals": 200, "gold": 1500000 } },
+    { "id": "rebirth_30",      "name": "수레바퀴",          "description": "환생 30회",                "stat": "rebirthCount",     "target": 30,        "reward": { "crystals": 500, "gold": 5000000 } },
+    { "id": "rebirth_100",     "name": "영원의 회귀자",     "description": "환생 100회",               "stat": "rebirthCount",     "target": 100,       "reward": { "crystals": 2000, "gold": 30000000 } },
+    { "id": "encourage_1000",  "name": "다정한 마음",       "description": "격려 1,000회",             "stat": "encourageCount",   "target": 1000,      "reward": { "crystals": 100, "gold": 500000 } },
+    { "id": "encourage_5000",  "name": "끝없는 응원",       "description": "격려 5,000회",             "stat": "encourageCount",   "target": 5000,      "reward": { "crystals": 400, "gold": 4000000 } },
+    { "id": "playtime_24h",    "name": "하루의 기록",       "description": "플레이타임 24시간",        "stat": "playtimeSec",      "target": 86400,     "reward": { "crystals": 50, "gold": 200000 } },
+    { "id": "playtime_72h",    "name": "사흘 만에 영웅",    "description": "플레이타임 72시간",        "stat": "playtimeSec",      "target": 259200,    "reward": { "crystals": 150, "gold": 1000000 } },
+    { "id": "playtime_168h",   "name": "주 단위 헌신자",    "description": "플레이타임 7일 (168시간)", "stat": "playtimeSec",      "target": 604800,    "reward": { "crystals": 400, "gold": 5000000 } },
+    { "id": "playtime_720h",   "name": "월 단위 마스터",    "description": "플레이타임 30일",          "stat": "playtimeSec",      "target": 2592000,   "reward": { "crystals": 1500, "gold": 30000000 } },
+    { "id": "flee_0_50",       "name": "달아나지 않는 자",  "description": "도망 0회로 50보스 처치",   "stat": "fleeCount",        "target": 0,         "invertCheck": true, "reward": { "crystals": 200, "gold": 1000000 } },
+    { "id": "first_unicorn",   "name": "유니콘의 친구",     "description": "환생 8회 + 보스 60회 — 유니콘 해금", "stat": "rebirthCount", "target": 8, "reward": { "crystals": 50, "gold": 500000 } },
+    { "id": "all_chapters",    "name": "모든 챕터 정복",    "description": "최고 스테이지 850 도달 (챕터 12 진입)", "stat": "deepestStage", "target": 850, "reward": { "crystals": 300, "gold": 5000000 } },
+    { "id": "kill_5m",         "name": "오백만의 영혼",     "description": "통산 5,000,000마리 처치", "stat": "totalKills",       "target": 5000000,   "reward": { "crystals": 1000, "gold": 50000000 } },
+    { "id": "boss_5000",       "name": "보스의 신",         "description": "통산 보스 5,000회 처치",  "stat": "totalBossKills",   "target": 5000,      "reward": { "crystals": 1500, "gold": 80000000 } },
+    { "id": "codex_pets_50",   "name": "동물 친구들",       "description": "펫 도감 절반(20) 발견",   "stat": "codexPetsCount",   "target": 20,        "reward": { "crystals": 100, "gold": 500000 } },
+    { "id": "codex_pets_all",  "name": "동물의 왕",         "description": "모든 펫 발견",            "stat": "codexPetsCount",   "target": 40,        "reward": { "crystals": 500, "gold": 5000000 } },
+    { "id": "codex_costumes_all", "name": "옷장의 주인",    "description": "모든 코스튬 해금",         "stat": "codexCostumesCount", "target": 32,      "reward": { "crystals": 400, "gold": 4000000 } },
+    { "id": "codex_equipment_30", "name": "수집가 입문",    "description": "장비 30종 발견",          "stat": "codexEquipmentCount", "target": 30,     "reward": { "crystals": 80, "gold": 300000 } },
+    { "id": "codex_equipment_all", "name": "장비 마스터",   "description": "모든 장비 발견",          "stat": "codexEquipmentCount", "target": 65,     "reward": { "crystals": 600, "gold": 8000000 } },
+    { "id": "codex_companions_all", "name": "친구의 모임", "description": "모든 동료 영입",          "stat": "codexCompanionsCount", "target": 22,    "reward": { "crystals": 500, "gold": 6000000 } },
+    { "id": "codex_weapons_all",  "name": "무기 박물관",   "description": "모든 무기 발견",          "stat": "codexWeaponsCount", "target": 25,        "reward": { "crystals": 400, "gold": 4000000 } },
+    { "id": "codex_enemies_all",  "name": "적 도감 완성",  "description": "모든 적 발견",            "stat": "codexEnemiesCount", "target": 52,        "reward": { "crystals": 500, "gold": 5000000 } },
+    { "id": "codex_bosses_all",   "name": "보스 헌터의 도감", "description": "모든 보스 발견",       "stat": "codexBossesCount",  "target": 13,        "reward": { "crystals": 700, "gold": 10000000 } },
+    { "id": "codex_master",       "name": "도감의 주인",   "description": "도감 전체 200항목 발견",   "stat": "codexTotalCount",   "target": 200,       "reward": { "crystals": 2000, "gold": 50000000 } },
+    { "id": "stage_3000",         "name": "끝없는 여정",   "description": "최고 스테이지 3000 도달",  "stat": "deepestStage",      "target": 3000,      "reward": { "crystals": 1000, "gold": 50000000 } },
+    { "id": "stage_5000",         "name": "한계 너머",     "description": "최고 스테이지 5000 도달",  "stat": "deepestStage",      "target": 5000,      "reward": { "crystals": 2000, "gold": 100000000 } },
+    { "id": "rebirth_50",         "name": "윤회의 마스터", "description": "환생 50회",                "stat": "rebirthCount",      "target": 50,        "reward": { "crystals": 1000, "gold": 10000000 } },
+    { "id": "kill_50m",           "name": "오천만 영혼",   "description": "통산 5천만 처치",          "stat": "totalKills",        "target": 50000000,  "reward": { "crystals": 3000, "gold": 200000000 } },
+    { "id": "boss_oneness",       "name": "일자(一者)의 강림", "description": "최고 스테이지 2200 (챕터 16)", "stat": "deepestStage", "target": 2200, "reward": { "crystals": 1500, "gold": 80000000 } },
+    { "id": "playtime_2160h",     "name": "3개월 플레이",  "description": "플레이타임 90일 (2160시간)", "stat": "playtimeSec",     "target": 7776000,   "reward": { "crystals": 5000, "gold": 500000000 } },
+    { "id": "encourage_20k",      "name": "끝없는 응원자", "description": "격려 20,000회",            "stat": "encourageCount",    "target": 20000,     "reward": { "crystals": 1000, "gold": 30000000 } },
+    { "id": "codex_400",          "name": "도감 마스터",   "description": "도감 400항목 발견",        "stat": "codexTotalCount",   "target": 400,       "reward": { "crystals": 5000, "gold": 200000000 } },
+    { "id": "codex_complete",     "name": "도감 완성자",   "description": "도감 모든 항목 발견",      "stat": "codexTotalCount",   "target": 318,       "reward": { "crystals": 10000, "gold": 1000000000 } },
+    { "id": "stage_8000",         "name": "끝의 너머",     "description": "최고 스테이지 8000 도달",   "stat": "deepestStage",      "target": 8000,      "reward": { "crystals": 4000, "gold": 500000000 } },
+    { "id": "stage_9999",         "name": "가능성의 끝",   "description": "최고 스테이지 9999 도달",   "stat": "deepestStage",      "target": 9999,      "reward": { "crystals": 8000, "gold": 1000000000 } },
+    { "id": "rebirth_200",        "name": "윤회의 신",     "description": "환생 200회",                "stat": "rebirthCount",      "target": 200,       "reward": { "crystals": 5000, "gold": 100000000 } },
+    { "id": "kill_100m",          "name": "1억 살해자",    "description": "통산 1억 처치",             "stat": "totalKills",        "target": 100000000, "reward": { "crystals": 6000, "gold": 500000000 } },
+    { "id": "kill_1b",            "name": "10억의 종말자", "description": "통산 10억 처치",            "stat": "totalKills",        "target": 1000000000, "reward": { "crystals": 20000, "gold": 5000000000 } },
+    { "id": "boss_20000",         "name": "보스 학살자",   "description": "통산 보스 20,000회 처치",   "stat": "totalBossKills",    "target": 20000,     "reward": { "crystals": 4000, "gold": 200000000 } },
+    { "id": "playtime_4320h",     "name": "6개월 플레이",  "description": "플레이타임 180일",          "stat": "playtimeSec",       "target": 15552000,  "reward": { "crystals": 10000, "gold": 1000000000 } },
+    { "id": "encourage_50k",      "name": "응원의 신",     "description": "격려 50,000회",             "stat": "encourageCount",    "target": 50000,     "reward": { "crystals": 3000, "gold": 100000000 } },
+    { "id": "gold_10t",           "name": "10조 자산가",   "description": "통산 골드 10조",            "stat": "totalGold",         "target": 10000000000000, "reward": { "crystals": 8000, "gold": 0 } },
+    { "id": "damage_10t",         "name": "10조 파괴력",   "description": "통산 데미지 10조",          "stat": "totalDamage",       "target": 10000000000000, "reward": { "crystals": 8000, "gold": 0 } },
+    { "id": "codex_500",          "name": "도감 도전자",   "description": "도감 500항목 발견",         "stat": "codexTotalCount",   "target": 500,       "reward": { "crystals": 6000, "gold": 300000000 } },
+    { "id": "first_step",         "name": "첫 스테이지 클리어","description": "스테이지 10 도달",     "stat": "deepestStage",      "target": 10,        "reward": { "crystals": 1, "gold": 100 } },
+    { "id": "thousand_steps",     "name": "천 걸음",       "description": "스테이지 1000 도달",        "stat": "deepestStage",      "target": 1000,      "reward": { "crystals": 600, "gold": 15000000 } },
+    { "id": "codex_runes_30",     "name": "룬 수집가",     "description": "룬 30개 발견",               "stat": "codexRunesCount",   "target": 30,        "reward": { "crystals": 200, "gold": 1000000 } },
+    { "id": "codex_runes_all",    "name": "룬 마스터",     "description": "모든 룬 발견 (60개)",         "stat": "codexRunesCount",   "target": 60,        "reward": { "crystals": 800, "gold": 8000000 } },
+    { "id": "codex_titles_30",    "name": "수많은 칭호",   "description": "칭호 30개 보유",             "stat": "codexTitlesCount",  "target": 30,        "reward": { "crystals": 300, "gold": 2000000 } },
+    { "id": "codex_titles_all",   "name": "칭호 마스터",   "description": "모든 칭호 (42개) 보유",      "stat": "codexTitlesCount",  "target": 42,        "reward": { "crystals": 1000, "gold": 10000000 } },
+    { "id": "codex_artifacts_30", "name": "신물 수집가",   "description": "신물 30개 발견",             "stat": "codexArtifactsCount","target": 30,       "reward": { "crystals": 400, "gold": 3000000 } },
+    { "id": "codex_artifacts_all","name": "신물 마스터",   "description": "모든 신물 (50개) 발견",      "stat": "codexArtifactsCount","target": 50,       "reward": { "crystals": 1500, "gold": 20000000 } },
+    { "id": "stage_4000",         "name": "진리에 한걸음", "description": "스테이지 4000 도달",         "stat": "deepestStage",      "target": 4000,      "reward": { "crystals": 1500, "gold": 80000000 } },
+    { "id": "stage_6000",         "name": "근원의 길",     "description": "스테이지 6000 도달",         "stat": "deepestStage",      "target": 6000,      "reward": { "crystals": 3000, "gold": 200000000 } },
+    { "id": "boss_50000",         "name": "보스 황제",     "description": "통산 보스 50,000회 처치",    "stat": "totalBossKills",    "target": 50000,     "reward": { "crystals": 6000, "gold": 500000000 } },
+    { "id": "encourage_100k",     "name": "100K 격려",     "description": "격려 100,000회",             "stat": "encourageCount",    "target": 100000,    "reward": { "crystals": 5000, "gold": 200000000 } },
+    { "id": "rebirth_500",        "name": "환생의 화신",   "description": "환생 500회",                 "stat": "rebirthCount",      "target": 500,       "reward": { "crystals": 10000, "gold": 1000000000 } },
+    { "id": "kill_10b",           "name": "100억 종결자",  "description": "통산 100억 처치",            "stat": "totalKills",        "target": 10000000000, "reward": { "crystals": 50000, "gold": 10000000000 } }
+  ]
+}

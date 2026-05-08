@@ -1,0 +1,59 @@
+{
+  "config": {
+    "durationDays": 30
+  },
+  "list": [
+    {
+      "id": "season_spring",
+      "name": "봄의 환희",
+      "icon": "🌸",
+      "color": "0xff9ec7",
+      "description": "꽃이 만개한 봄. 골드 +20%, EXP +10%.",
+      "globalBonus": { "goldBonus": 0.20, "expBonus": 0.10 },
+      "missions": [
+        { "id": "spring_kill", "name": "봄의 사냥", "type": "kill_count", "target": 10000, "reward": { "crystals": 30, "gold": 1000000 } },
+        { "id": "spring_boss", "name": "꽃잎 보스",   "type": "boss_kill", "target": 30,    "reward": { "crystals": 50, "gold": 3000000 } },
+        { "id": "spring_stage","name": "봄의 여행",   "type": "stage_progress", "target": 100, "reward": { "crystals": 80, "gold": 8000000 } }
+      ]
+    },
+    {
+      "id": "season_summer",
+      "name": "여름의 열기",
+      "icon": "☀️",
+      "color": "0xff8a3a",
+      "description": "뜨거운 여름. 탭 +20%, 크리 +5%.",
+      "globalBonus": { "atkBonus": 0.20, "crit": 0.05 },
+      "missions": [
+        { "id": "summer_dmg",   "name": "여름의 격렬", "type": "damage_total", "target": 100000000, "reward": { "crystals": 40, "gold": 1500000 } },
+        { "id": "summer_kill",  "name": "여름 학살",   "type": "kill_count",   "target": 30000,     "reward": { "crystals": 70, "gold": 5000000 } },
+        { "id": "summer_boss",  "name": "여름 사냥",   "type": "boss_kill",    "target": 50,        "reward": { "crystals": 100, "gold": 10000000 } }
+      ]
+    },
+    {
+      "id": "season_autumn",
+      "name": "가을의 결실",
+      "icon": "🍁",
+      "color": "0xc89a4a",
+      "description": "수확의 계절. 골드 +30%, 동료 DPS +10%.",
+      "globalBonus": { "goldBonus": 0.30, "companionDpsMul": 0.10 },
+      "missions": [
+        { "id": "autumn_gold",  "name": "가을 수확", "type": "gold_earn",      "target": 10000000, "reward": { "crystals": 50, "gold": 2000000 } },
+        { "id": "autumn_stage", "name": "가을 원정", "type": "stage_progress", "target": 200,       "reward": { "crystals": 80, "gold": 6000000 } },
+        { "id": "autumn_boss",  "name": "단풍 보스", "type": "boss_kill",      "target": 70,        "reward": { "crystals": 150, "gold": 15000000 } }
+      ]
+    },
+    {
+      "id": "season_winter",
+      "name": "겨울의 시련",
+      "icon": "❄️",
+      "color": "0x9ad8ff",
+      "description": "얼어붙은 겨울. 멘탈 회복 +1.0/s, 크리 데미지 +30%.",
+      "globalBonus": { "mentalRegenPerSec": 1.0, "critMulAdd": 0.30 },
+      "missions": [
+        { "id": "winter_encourage","name": "겨울의 응원", "type": "encourage",      "target": 1000,      "reward": { "crystals": 40, "gold": 1000000 } },
+        { "id": "winter_kill",     "name": "겨울 학살",   "type": "kill_count",     "target": 50000,     "reward": { "crystals": 100, "gold": 8000000 } },
+        { "id": "winter_dmg",      "name": "얼어붙은 일격","type": "damage_total",   "target": 1000000000,"reward": { "crystals": 200, "gold": 20000000 } }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "config": {
+    "minStageToRebirth": 30,
+    "crystalFormula": "stage*0.4 + chapter*5"
+  },
+  "perks": {
+    "courage_mul": {
+      "id": "courage_mul",
+      "name": "용기의 결실",
+      "description": "전체 데미지 +10% (영구)",
+      "baseCost": 1,
+      "costMul": 1.5,
+      "effect": "atkMul",
+      "perLevel": 0.10,
+      "maxLevel": 50
+    },
+    "starting_gold": {
+      "id": "starting_gold",
+      "name": "여행 자금",
+      "description": "환생 시작 시 골드 +80",
+      "baseCost": 1,
+      "costMul": 1.4,
+      "effect": "startGoldAdd",
+      "perLevel": 80,
+      "maxLevel": 30
+    },
+    "starting_mental": {
+      "id": "starting_mental",
+      "name": "익숙함",
+      "description": "환생 시작 멘탈 +8",
+      "baseCost": 2,
+      "costMul": 1.45,
+      "effect": "startMentalAdd",
+      "perLevel": 8,
+      "maxLevel": 20
+    },
+    "mental_dmg_reduce": {
+      "id": "mental_dmg_reduce",
+      "name": "둔감해짐",
+      "description": "멘탈 감소량 -5% (영구)",
+      "baseCost": 3,
+      "costMul": 1.5,
+      "effect": "mentalDmgReduce",
+      "perLevel": 0.05,
+      "maxLevel": 12
+    },
+    "offline_bonus": {
+      "id": "offline_bonus",
+      "name": "충분한 휴식",
+      "description": "오프라인 보상 +20%",
+      "baseCost": 2,
+      "costMul": 1.45,
+      "effect": "offlineMul",
+      "perLevel": 0.20,
+      "maxLevel": 25
+    },
+    "crit_perm": {
+      "id": "crit_perm",
+      "name": "예리한 직관",
+      "description": "크리티컬 확률 +1% (영구)",
+      "baseCost": 4,
+      "costMul": 1.5,
+      "effect": "critAdd",
+      "perLevel": 0.01,
+      "maxLevel": 25
+    },
+    "tap_perm": {
+      "id": "tap_perm",
+      "name": "단련된 손",
+      "description": "탭 데미지 +5% (영구)",
+      "baseCost": 5,
+      "costMul": 1.55,
+      "effect": "atkBonus",
+      "perLevel": 0.05,
+      "maxLevel": 30
+    },
+    "companion_perm": {
+      "id": "companion_perm",
+      "name": "동료의 우정",
+      "description": "동료 DPS +10% (영구)",
+      "baseCost": 6,
+      "costMul": 1.55,
+      "effect": "companionDpsMul",
+      "perLevel": 0.10,
+      "maxLevel": 20
+    },
+    "auto_speed": {
+      "id": "auto_speed",
+      "name": "신속한 강화",
+      "description": "자동 강화 간격 -100ms (영구)",
+      "baseCost": 8,
+      "costMul": 1.6,
+      "effect": "autoUpgradeReduce",
+      "perLevel": 100,
+      "maxLevel": 10
+    },
+    "gold_perm": {
+      "id": "gold_perm",
+      "name": "황금 손",
+      "description": "골드 획득 +5% (영구)",
+      "baseCost": 5,
+      "costMul": 1.55,
+      "effect": "goldBonusAdd",
+      "perLevel": 0.05,
+      "maxLevel": 30
+    },
+    "exp_perm": {
+      "id": "exp_perm",
+      "name": "경험의 길",
+      "description": "EXP +5% (영구)",
+      "baseCost": 5,
+      "costMul": 1.55,
+      "effect": "expBonusAdd",
+      "perLevel": 0.05,
+      "maxLevel": 30
+    },
+    "boss_dmg": {
+      "id": "boss_dmg",
+      "name": "보스 사냥꾼",
+      "description": "보스 데미지 +8% (영구)",
+      "baseCost": 7,
+      "costMul": 1.6,
+      "effect": "bossDmgMul",
+      "perLevel": 0.08,
+      "maxLevel": 20
+    },
+    "mental_perm": {
+      "id": "mental_perm",
+      "name": "강철 멘탈",
+      "description": "최대 멘탈 +5 (영구)",
+      "baseCost": 6,
+      "costMul": 1.55,
+      "effect": "mentalMaxAdd",
+      "perLevel": 5,
+      "maxLevel": 25
+    },
+    "boss_drop": {
+      "id": "boss_drop",
+      "name": "보스 드롭 +",
+      "description": "보스 처치 시 골드 +15% (영구)",
+      "baseCost": 8,
+      "costMul": 1.6,
+      "effect": "bossGoldMul",
+      "perLevel": 0.15,
+      "maxLevel": 15
+    },
+    "crit_perm_v2": {
+      "id": "crit_perm_v2",
+      "name": "예리함 강화",
+      "description": "크리티컬 데미지 +10% (영구)",
+      "baseCost": 9,
+      "costMul": 1.6,
+      "effect": "critMulAdd",
+      "perLevel": 0.10,
+      "maxLevel": 20
+    },
+    "magnet_perm": {
+      "id": "magnet_perm",
+      "name": "수집의 손",
+      "description": "장비 드롭 확률 +5% (영구)",
+      "baseCost": 7,
+      "costMul": 1.55,
+      "effect": "dropChanceAdd",
+      "perLevel": 0.05,
+      "maxLevel": 15
+    },
+    "starting_xp": {
+      "id": "starting_xp",
+      "name": "축적된 지식",
+      "description": "환생 시작 시 EXP +50",
+      "baseCost": 4,
+      "costMul": 1.5,
+      "effect": "startExpAdd",
+      "perLevel": 50,
+      "maxLevel": 25
+    },
+    "boss_speedkill": {
+      "id": "boss_speedkill",
+      "name": "보스 처단",
+      "description": "보스 데미지 +12% (영구)",
+      "baseCost": 10,
+      "costMul": 1.65,
+      "effect": "bossDmgMul",
+      "perLevel": 0.12,
+      "maxLevel": 15
+    },
+    "perm_lucky": {
+      "id": "perm_lucky",
+      "name": "행운의 별",
+      "description": "결정 드롭 확률 +1% (영구)",
+      "baseCost": 12,
+      "costMul": 1.7,
+      "effect": "crystalDropAdd",
+      "perLevel": 0.01,
+      "maxLevel": 20
+    }
+  }
+}

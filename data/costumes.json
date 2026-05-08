@@ -1,0 +1,223 @@
+{
+  "list": [
+    {
+      "id": "default",
+      "name": "기본 옷",
+      "description": "왕국에서 받은 평범한 옷",
+      "color": "0xf2c2a8",
+      "hairColor": "0x8b5a3c",
+      "effect": {},
+      "unlock": "default"
+    },
+    {
+      "id": "noble",
+      "name": "귀족 의상",
+      "description": "환생 1회 후 해금. 골드 +5%",
+      "color": "0xb8d8f2",
+      "hairColor": "0x4a3c5a",
+      "effect": { "goldBonus": 0.05 },
+      "unlock": "rebirth>=1"
+    },
+    {
+      "id": "knight",
+      "name": "기사 갑옷",
+      "description": "보스 20회 후 해금. HP +200",
+      "color": "0xc4cdd6",
+      "hairColor": "0x3a3a3a",
+      "effect": { "hp": 200 },
+      "unlock": "totalBossKills>=20"
+    },
+    {
+      "id": "mage",
+      "name": "마도사 로브",
+      "description": "스테이지 100 후 해금. 크리 +5%",
+      "color": "0xb085f5",
+      "hairColor": "0xffd76b",
+      "effect": { "crit": 0.05 },
+      "unlock": "deepestStage>=100"
+    },
+    {
+      "id": "hero_legend",
+      "name": "전설의 용사",
+      "description": "환생 5회 후 해금. 탭 +10%, 골드 +10%",
+      "color": "0xffd76b",
+      "hairColor": "0xff5252",
+      "effect": { "atkBonus": 0.10, "goldBonus": 0.10 },
+      "unlock": "rebirth>=5"
+    },
+    {
+      "id": "shadow",
+      "name": "그림자 의상",
+      "description": "스테이지 150 후 해금. 크리 +6%, 탭 +5%",
+      "color": "0x2a2a3a",
+      "hairColor": "0x6a3a8a",
+      "effect": { "crit": 0.06, "atkBonus": 0.05 },
+      "unlock": "deepestStage>=150"
+    },
+    {
+      "id": "eternal_robe",
+      "name": "영원의 로브",
+      "description": "환생 10회 후 해금. 모든 보너스 +5%",
+      "color": "0x6ad4ff",
+      "hairColor": "0xffffff",
+      "effect": { "atkBonus": 0.05, "goldBonus": 0.05, "crit": 0.05 },
+      "unlock": "rebirth>=10"
+    },
+    {
+      "id": "crystal_armor",
+      "name": "수정 갑옷",
+      "description": "환생 7회 후 해금. 탭 +8%, 크리 +5%",
+      "color": "0xb0e0ff",
+      "hairColor": "0x4a8aff",
+      "effect": { "atkBonus": 0.08, "crit": 0.05 },
+      "unlock": "rebirth>=7"
+    },
+    {
+      "id": "void_cloak",
+      "name": "공허의 망토",
+      "description": "스테이지 300 후 해금. 모든 보너스 +6%",
+      "color": "0x1a1a3a",
+      "hairColor": "0x6a3a8a",
+      "effect": { "atkBonus": 0.06, "goldBonus": 0.06, "crit": 0.06, "expBonus": 0.06 },
+      "unlock": "deepestStage>=300"
+    },
+    {
+      "id": "pirate",
+      "name": "해적 의상",
+      "description": "보스 8회 처치 후 해금. 골드 +12%, 크리 +5%",
+      "color": "0x6a3a3a",
+      "hairColor": "0x2a2a2a",
+      "effect": { "goldBonus": 0.12, "crit": 0.05 },
+      "unlock": "totalBossKills>=8"
+    },
+    {
+      "id": "ninja_garb",
+      "name": "닌자 의상",
+      "description": "스테이지 70 후 해금. 탭 +10%, 크리 +6%",
+      "color": "0x2a2a3a",
+      "hairColor": "0x1a1a1a",
+      "effect": { "atkBonus": 0.10, "crit": 0.06 },
+      "unlock": "deepestStage>=70"
+    },
+    {
+      "id": "samurai",
+      "name": "사무라이 갑주",
+      "description": "스테이지 120 후 해금. 탭 +12%, EXP +8%",
+      "color": "0x8a2a2a",
+      "hairColor": "0x000000",
+      "effect": { "atkBonus": 0.12, "expBonus": 0.08 },
+      "unlock": "deepestStage>=120"
+    },
+    {
+      "id": "royal",
+      "name": "왕족 예복",
+      "description": "환생 3회 후 해금. 골드 +15%, EXP +5%",
+      "color": "0xb086c8",
+      "hairColor": "0xffd76b",
+      "effect": { "goldBonus": 0.15, "expBonus": 0.05 },
+      "unlock": "rebirth>=3"
+    },
+    {
+      "id": "beach",
+      "name": "해변 복장",
+      "description": "스테이지 25 후 해금. EXP +12%",
+      "color": "0xffe8a8",
+      "hairColor": "0x6acabc",
+      "effect": { "expBonus": 0.12 },
+      "unlock": "deepestStage>=25"
+    },
+    {
+      "id": "witch",
+      "name": "마녀 의상",
+      "description": "보스 15회 처치 후 해금. 크리 +8%, EXP +6%",
+      "color": "0x4a2a6a",
+      "hairColor": "0x2a8a4a",
+      "effect": { "crit": 0.08, "expBonus": 0.06 },
+      "unlock": "totalBossKills>=15"
+    },
+    {
+      "id": "vampire",
+      "name": "뱀파이어 망토",
+      "description": "스테이지 175 후 해금. 탭 +9%, 크리 +5%",
+      "color": "0x3a0a0a",
+      "hairColor": "0x8a3a3a",
+      "effect": { "atkBonus": 0.09, "crit": 0.05 },
+      "unlock": "deepestStage>=175"
+    },
+    {
+      "id": "robot",
+      "name": "메카 슈트",
+      "description": "환생 6회 후 해금. 탭 +10%, EXP +10%",
+      "color": "0x6a8aaa",
+      "hairColor": "0x4a4a6a",
+      "effect": { "atkBonus": 0.10, "expBonus": 0.10 },
+      "unlock": "rebirth>=6"
+    },
+    {
+      "id": "demon_garb",
+      "name": "마족 갑주",
+      "description": "보스 50회 처치 후 해금. 탭 +14%, 크리 +5%",
+      "color": "0x3a0a3a",
+      "hairColor": "0x6a0a6a",
+      "effect": { "atkBonus": 0.14, "crit": 0.05 },
+      "unlock": "totalBossKills>=50"
+    },
+    {
+      "id": "angel",
+      "name": "천사 의상",
+      "description": "격려 200회 후 해금. 멘탈 회복 +0.5/초, 모든 +3%",
+      "color": "0xfffbe6",
+      "hairColor": "0xffd76b",
+      "effect": { "mentalRegenPerSec": 0.5, "atkBonus": 0.03, "goldBonus": 0.03, "crit": 0.03, "expBonus": 0.03 },
+      "unlock": "encourageCount>=200"
+    },
+    {
+      "id": "chef",
+      "name": "셰프 복장",
+      "description": "최고 스테이지 50 후 해금. 골드 +18%",
+      "color": "0xffffff",
+      "hairColor": "0x4a3a3a",
+      "effect": { "goldBonus": 0.18 },
+      "unlock": "deepestStage>=50"
+    },
+    {
+      "id": "scholar",
+      "name": "학자 로브",
+      "description": "환생 2회 후 해금. EXP +20%",
+      "color": "0x6a4a2a",
+      "hairColor": "0xaaaaaa",
+      "effect": { "expBonus": 0.20 },
+      "unlock": "rebirth>=2"
+    },
+    { "id": "spy",         "name": "스파이",     "description": "스테이지 60 후. 크리 +7%, EXP +5%",  "color": "0x1a1a2a", "hairColor": "0x2a2a4a", "effect": { "crit": 0.07, "expBonus": 0.05 }, "unlock": "deepestStage>=60" },
+    { "id": "magician",    "name": "마술사",     "description": "보스 12회. EXP +15%, 크리 +5%",       "color": "0x2a0a4a", "hairColor": "0x6a2a8a", "effect": { "expBonus": 0.15, "crit": 0.05 }, "unlock": "totalBossKills>=12" },
+    { "id": "cowboy",      "name": "카우보이",   "description": "스테이지 90. 탭 +10%, 골드 +8%",     "color": "0x8a4a2a", "hairColor": "0x4a2a1a", "effect": { "atkBonus": 0.10, "goldBonus": 0.08 }, "unlock": "deepestStage>=90" },
+    { "id": "cyber",       "name": "사이버펑크", "description": "환생 8회. 탭 +12%, 크리 +6%",        "color": "0x4ad6e6", "hairColor": "0xff5252", "effect": { "atkBonus": 0.12, "crit": 0.06 }, "unlock": "rebirth>=8" },
+    { "id": "priest",      "name": "신관",       "description": "격려 300회. 멘탈 +0.6/s, 모든 +2%", "color": "0xfffbe6", "hairColor": "0xe6c890", "effect": { "mentalRegenPerSec": 0.6, "atkBonus": 0.02, "goldBonus": 0.02, "crit": 0.02, "expBonus": 0.02 }, "unlock": "encourageCount>=300" },
+    { "id": "blacksmith",  "name": "대장장이",   "description": "스테이지 110. 탭 +13%",              "color": "0x6a4a3a", "hairColor": "0x2a1a1a", "effect": { "atkBonus": 0.13 }, "unlock": "deepestStage>=110" },
+    { "id": "astronaut",   "name": "우주복",     "description": "스테이지 250. 모든 +5%",             "color": "0xeeeeee", "hairColor": "0x6a8aaa", "effect": { "atkBonus": 0.05, "goldBonus": 0.05, "crit": 0.05, "expBonus": 0.05 }, "unlock": "deepestStage>=250" },
+    { "id": "inquisitor",  "name": "심문관",     "description": "보스 35회. 탭 +15%, 크리 +5%",       "color": "0x4a0a0a", "hairColor": "0x2a0a0a", "effect": { "atkBonus": 0.15, "crit": 0.05 }, "unlock": "totalBossKills>=35" },
+    { "id": "king",        "name": "왕복",       "description": "환생 12회. 골드 +20%, 모든 +5%",     "color": "0xffd76b", "hairColor": "0xffd76b", "effect": { "goldBonus": 0.20, "atkBonus": 0.05, "crit": 0.05, "expBonus": 0.05 }, "unlock": "rebirth>=12" },
+    { "id": "explorer",    "name": "탐험가",     "description": "스테이지 200. EXP +18%, 골드 +6%",   "color": "0x6a4a2a", "hairColor": "0x4a2a1a", "effect": { "expBonus": 0.18, "goldBonus": 0.06 }, "unlock": "deepestStage>=200" },
+    { "id": "kitsune_robe","name": "구미호 도복","description": "환생 15회. 모든 +7%",                "color": "0xff5a8a", "hairColor": "0xffd76b", "effect": { "atkBonus": 0.07, "goldBonus": 0.07, "crit": 0.07, "expBonus": 0.07 }, "unlock": "rebirth>=15" },
+    { "id": "knight_holy", "name": "성기사 갑주","description": "보스 80회. 탭 +18%, 멘탈 +0.5/s",   "color": "0xfffbe6", "hairColor": "0xffd76b", "effect": { "atkBonus": 0.18, "mentalRegenPerSec": 0.5 }, "unlock": "totalBossKills>=80" },
+    { "id": "void_lord",   "name": "공허 군주의 의상","description": "환생 18회. 모든 +8%",          "color": "0x080020", "hairColor": "0x6a2a8a", "effect": { "atkBonus": 0.08, "goldBonus": 0.08, "crit": 0.08, "expBonus": 0.08 }, "unlock": "rebirth>=18" },
+    { "id": "phoenix_robe","name": "불사조 의상","description": "스테이지 280. 탭 +16%, 크리 +6%",   "color": "0xff5252", "hairColor": "0xffe066", "effect": { "atkBonus": 0.16, "crit": 0.06 }, "unlock": "deepestStage>=280" },
+    { "id": "starlit_robe","name": "별빛 의상",  "description": "환생 14회. EXP +20%, 모든 +4%",      "color": "0x6a8aaa", "hairColor": "0xffe066", "effect": { "expBonus": 0.20, "atkBonus": 0.04, "goldBonus": 0.04, "crit": 0.04 }, "unlock": "rebirth>=14" },
+    { "id": "celestial",   "name": "천상의 의상","description": "환생 22회. 모든 +10%",              "color": "0xfffbe6", "hairColor": "0xfff89c", "effect": { "atkBonus": 0.10, "goldBonus": 0.10, "crit": 0.10, "expBonus": 0.10, "mentalRegenPerSec": 0.4 }, "unlock": "rebirth>=22" },
+    { "id": "berserk",     "name": "광전사 갑주","description": "보스 100회. 탭 +20%",               "color": "0x8a1a1a", "hairColor": "0xff5252", "effect": { "atkBonus": 0.20 }, "unlock": "totalBossKills>=100" },
+    { "id": "sage",        "name": "현자 로브",  "description": "환생 25회. EXP +30%, 모든 +5%",     "color": "0x4a3a8a", "hairColor": "0xeeeeee", "effect": { "expBonus": 0.30, "atkBonus": 0.05, "goldBonus": 0.05, "crit": 0.05 }, "unlock": "rebirth>=25" },
+    { "id": "demon_slayer","name": "마왕사냥꾼", "description": "보스 150회. 탭 +18%, 크리 +8%",     "color": "0x4a0a4a", "hairColor": "0xc02020", "effect": { "atkBonus": 0.18, "crit": 0.08 }, "unlock": "totalBossKills>=150" },
+    { "id": "absolute",    "name": "절대자 의상","description": "환생 28회. 모든 +12%",              "color": "0x000010", "hairColor": "0xfff89c", "effect": { "atkBonus": 0.12, "goldBonus": 0.12, "crit": 0.12, "expBonus": 0.12, "mentalRegenPerSec": 0.6 }, "unlock": "rebirth>=28" },
+    { "id": "trickster",   "name": "장난꾸러기 의상","description": "스테이지 300. 골드 +25%, 크리 +5%", "color": "0x6acabc", "hairColor": "0xff5a8a", "effect": { "goldBonus": 0.25, "crit": 0.05 }, "unlock": "deepestStage>=300" },
+    { "id": "warlord",     "name": "전쟁군주 갑주","description": "보스 200회. 탭 +25%",              "color": "0x4a1a1a", "hairColor": "0x8a2a2a", "effect": { "atkBonus": 0.25 }, "unlock": "totalBossKills>=200" },
+    { "id": "godslayer",   "name": "신을 베는 자","description": "환생 35회. 모든 +15%, 보스 데미지 +20%", "color": "0xfffbe6", "hairColor": "0xff5252", "effect": { "atkBonus": 0.15, "goldBonus": 0.15, "crit": 0.15, "expBonus": 0.15, "mentalRegenPerSec": 0.8 }, "unlock": "rebirth>=35" },
+    { "id": "ascended",    "name": "초월자",     "description": "환생 40회. 모든 +20%",              "color": "0xfffbe6", "hairColor": "0xff5a8a", "effect": { "atkBonus": 0.20, "goldBonus": 0.20, "crit": 0.20, "expBonus": 0.20, "mentalRegenPerSec": 1.0 }, "unlock": "rebirth>=40" },
+    { "id": "primordial",  "name": "원초의 옷",  "description": "환생 50회. 모든 +25%",              "color": "0x000010", "hairColor": "0xff5252", "effect": { "atkBonus": 0.25, "goldBonus": 0.25, "crit": 0.25, "expBonus": 0.25, "mentalRegenPerSec": 1.5 }, "unlock": "rebirth>=50" },
+    { "id": "creator_robe","name": "창조주 의상","description": "스테이지 5000. 모든 +18%",          "color": "0xfffbe6", "hairColor": "0xfff89c", "effect": { "atkBonus": 0.18, "goldBonus": 0.18, "crit": 0.18, "expBonus": 0.18 }, "unlock": "deepestStage>=5000" },
+    { "id": "frost_lord",  "name": "서리군주",   "description": "스테이지 800. 탭 +20%, 크리 +8%",  "color": "0xa0d8ee", "hairColor": "0x4a8aaa", "effect": { "atkBonus": 0.20, "crit": 0.08 }, "unlock": "deepestStage>=800" },
+    { "id": "flame_lord",  "name": "화염군주",   "description": "보스 250회. 탭 +28%, 크리 +5%",     "color": "0xc02020", "hairColor": "0xff8a3a", "effect": { "atkBonus": 0.28, "crit": 0.05 }, "unlock": "totalBossKills>=250" },
+    { "id": "void_knight", "name": "공허기사",   "description": "스테이지 1500. 탭 +25%, 멘탈 +0.7/s","color": "0x4a0a6a", "hairColor": "0xc8a4ee", "effect": { "atkBonus": 0.25, "mentalRegenPerSec": 0.7 }, "unlock": "deepestStage>=1500" },
+    { "id": "phoenix_lord","name": "불사조 군주","description": "환생 45회. 모든 +22%",              "color": "0xff5252", "hairColor": "0xffe066", "effect": { "atkBonus": 0.22, "goldBonus": 0.22, "crit": 0.22, "expBonus": 0.22, "mentalRegenPerSec": 1.2 }, "unlock": "rebirth>=45" }
+  ]
+}

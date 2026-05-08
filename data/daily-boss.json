@@ -1,0 +1,33 @@
+{
+  "config": {
+    "totalSec": 300,
+    "hpMul": 30,
+    "atkMul": 1,
+    "rewardCrystalsBase": 5,
+    "rewardCrystalsPerKill": 10,
+    "rewardGoldBase": 5000,
+    "rewardGoldPerKill": 30000
+  },
+  "rotation": [
+    "forest_lord",
+    "goblin_chief",
+    "lich",
+    "ifrit",
+    "demon_king",
+    "necromancer",
+    "time_tyrant",
+    "true_demon_king",
+    "dimension_warden",
+    "forgotten_lord",
+    "star_eater",
+    "cosmic_creator",
+    "eden_warden",
+    "deity_killer",
+    "time_devourer",
+    "the_one",
+    "multiverse_king",
+    "the_author",
+    "absolute_truth",
+    "the_source"
+  ]
+}

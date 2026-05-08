@@ -1,0 +1,278 @@
+{
+  "list": [
+    {
+      "id": "cat_kuro",
+      "name": "까망이",
+      "icon": "🐱",
+      "color": "0x222222",
+      "description": "검은 고양이. 골드 +18%.",
+      "effect": { "goldBonus": 0.18 },
+      "unlockHint": "처음부터 같이 있던 친구"
+    },
+    {
+      "id": "dog_shiro",
+      "name": "흰둥이",
+      "icon": "🐶",
+      "color": "0xeeeeee",
+      "description": "충실한 강아지. 동료 DPS +15%.",
+      "effect": { "companionDpsMul": 0.15 },
+      "unlockHint": "환생 1회 후 해금"
+    },
+    {
+      "id": "rabbit",
+      "name": "토끼",
+      "icon": "🐰",
+      "color": "0xffeec2",
+      "description": "재빠른 토끼. 크리 확률 +7%.",
+      "effect": { "crit": 0.07 },
+      "unlockHint": "보스 10회 처치 후 해금"
+    },
+    {
+      "id": "butterfly",
+      "name": "나비",
+      "icon": "🦋",
+      "color": "0xc4d7ff",
+      "description": "포근한 나비. 멘탈 자동 회복 +0.6/초.",
+      "effect": { "mentalRegenPerSec": 0.6 },
+      "unlockHint": "격려 100회 후 해금"
+    },
+    {
+      "id": "fox",
+      "name": "여우",
+      "icon": "🦊",
+      "color": "0xff8c42",
+      "description": "현명한 여우. EXP +25%, 탭 데미지 +8%.",
+      "effect": { "expBonus": 0.25, "atkBonus": 0.08 },
+      "unlockHint": "최고 스테이지 60 도달 후 해금"
+    },
+    {
+      "id": "owl",
+      "name": "올빼미",
+      "icon": "🦉",
+      "color": "0x8a7050",
+      "description": "지혜의 올빼미. 골드 +15%, EXP +15%.",
+      "effect": { "goldBonus": 0.15, "expBonus": 0.15 },
+      "unlockHint": "환생 3회 후 해금"
+    },
+    {
+      "id": "hamster",
+      "name": "햄스터",
+      "icon": "🐹",
+      "color": "0xffd6a3",
+      "description": "활기찬 햄스터. 멘탈 회복 +0.4/초, 크리 +3%.",
+      "effect": { "mentalRegenPerSec": 0.4, "crit": 0.03 },
+      "unlockHint": "격려 200회 후 해금"
+    },
+    {
+      "id": "phoenix",
+      "name": "불사조",
+      "icon": "🔥",
+      "color": "0xff5252",
+      "description": "전설의 불사조. 탭 +15%, 동료 DPS +10%.",
+      "effect": { "atkBonus": 0.15, "companionDpsMul": 0.10 },
+      "unlockHint": "최고 스테이지 200 도달 후 해금"
+    },
+    {
+      "id": "dragon_pet",
+      "name": "꼬마용",
+      "icon": "🐉",
+      "color": "0x4a2a8a",
+      "description": "최강의 친구. 모든 보너스 +8%.",
+      "effect": { "atkBonus": 0.08, "goldBonus": 0.08, "expBonus": 0.08, "crit": 0.08, "mentalRegenPerSec": 0.5 },
+      "unlockHint": "환생 10회 + 마왕 처치 후 해금"
+    },
+    {
+      "id": "turtle",
+      "name": "거북이",
+      "icon": "🐢",
+      "color": "0x4a8a4a",
+      "description": "느긋한 거북이. 멘탈 회복 +0.5/초, 크리 +3%.",
+      "effect": { "mentalRegenPerSec": 0.5, "crit": 0.03 },
+      "unlockHint": "보스 25회 처치 후 해금"
+    },
+    {
+      "id": "bee",
+      "name": "꿀벌",
+      "icon": "🐝",
+      "color": "0xffd84a",
+      "description": "부지런한 꿀벌. 골드 +12%, EXP +12%.",
+      "effect": { "goldBonus": 0.12, "expBonus": 0.12 },
+      "unlockHint": "최고 스테이지 120 도달 후 해금"
+    },
+    {
+      "id": "wolf",
+      "name": "늑대",
+      "icon": "🐺",
+      "color": "0x6a6a8a",
+      "description": "야성의 늑대. 크리 +5%, 동료 DPS +12%.",
+      "effect": { "crit": 0.05, "companionDpsMul": 0.12 },
+      "unlockHint": "환생 5회 후 해금"
+    },
+    {
+      "id": "panda",
+      "name": "팬더",
+      "icon": "🐼",
+      "color": "0xffffff",
+      "description": "태평한 팬더. 멘탈 회복 +0.4/초, 탭 +6%.",
+      "effect": { "mentalRegenPerSec": 0.4, "atkBonus": 0.06 },
+      "unlockHint": "최고 스테이지 80 도달 후 해금"
+    },
+    {
+      "id": "raccoon",
+      "name": "너구리",
+      "icon": "🦝",
+      "color": "0x6a4a3a",
+      "description": "도둑 너구리. 골드 +15%, 크리 +4%.",
+      "effect": { "goldBonus": 0.15, "crit": 0.04 },
+      "unlockHint": "보스 30회 처치 후 해금"
+    },
+    {
+      "id": "monkey",
+      "name": "원숭이",
+      "icon": "🐒",
+      "color": "0x8a5a3a",
+      "description": "장난꾸러기 원숭이. 탭 +10%, 골드 +5%.",
+      "effect": { "atkBonus": 0.10, "goldBonus": 0.05 },
+      "unlockHint": "최고 스테이지 50 도달 후 해금"
+    },
+    {
+      "id": "frog",
+      "name": "개구리",
+      "icon": "🐸",
+      "color": "0x4eaa6e",
+      "description": "차분한 개구리. 멘탈 회복 +0.4/초, EXP +8%.",
+      "effect": { "mentalRegenPerSec": 0.4, "expBonus": 0.08 },
+      "unlockHint": "격려 50회 후 해금"
+    },
+    {
+      "id": "eagle",
+      "name": "독수리",
+      "icon": "🦅",
+      "color": "0x6a4a2a",
+      "description": "날카로운 독수리. 크리 +6%, 탭 +6%.",
+      "effect": { "crit": 0.06, "atkBonus": 0.06 },
+      "unlockHint": "최고 스테이지 90 도달 후 해금"
+    },
+    {
+      "id": "lion",
+      "name": "사자",
+      "icon": "🦁",
+      "color": "0xd4a45a",
+      "description": "용맹한 사자. 탭 +12%, 동료 DPS +5%.",
+      "effect": { "atkBonus": 0.12, "companionDpsMul": 0.05 },
+      "unlockHint": "환생 4회 후 해금"
+    },
+    {
+      "id": "koala",
+      "name": "코알라",
+      "icon": "🐨",
+      "color": "0x8a8a8a",
+      "description": "졸린 코알라. 멘탈 회복 +0.6/초, 골드 +5%.",
+      "effect": { "mentalRegenPerSec": 0.6, "goldBonus": 0.05 },
+      "unlockHint": "격려 150회 후 해금"
+    },
+    {
+      "id": "sloth",
+      "name": "나무늘보",
+      "icon": "🦥",
+      "color": "0xa08862",
+      "description": "느긋한 나무늘보. EXP +20%, 골드 +10%.",
+      "effect": { "expBonus": 0.20, "goldBonus": 0.10 },
+      "unlockHint": "최고 스테이지 110 도달 후 해금"
+    },
+    {
+      "id": "octopus",
+      "name": "문어",
+      "icon": "🐙",
+      "color": "0xa050a0",
+      "description": "여덟 다리의 문어. 동료 DPS +14%.",
+      "effect": { "companionDpsMul": 0.14 },
+      "unlockHint": "보스 40회 처치 후 해금"
+    },
+    {
+      "id": "whale",
+      "name": "고래",
+      "icon": "🐋",
+      "color": "0x4a8aaa",
+      "description": "대양의 고래. 골드 +20%, EXP +10%.",
+      "effect": { "goldBonus": 0.20, "expBonus": 0.10 },
+      "unlockHint": "최고 스테이지 160 도달 후 해금"
+    },
+    {
+      "id": "deer",
+      "name": "사슴",
+      "icon": "🦌",
+      "color": "0xc89a6a",
+      "description": "숲의 사슴. EXP +20%, 멘탈 회복 +0.3/초.",
+      "effect": { "expBonus": 0.20, "mentalRegenPerSec": 0.3 },
+      "unlockHint": "환생 2회 후 해금"
+    },
+    {
+      "id": "hedgehog",
+      "name": "고슴도치",
+      "icon": "🦔",
+      "color": "0xa08470",
+      "description": "꼬마 고슴도치. 크리 +5%, 탭 +5%.",
+      "effect": { "crit": 0.05, "atkBonus": 0.05 },
+      "unlockHint": "최고 스테이지 40 도달 후 해금"
+    },
+    {
+      "id": "unicorn",
+      "name": "유니콘",
+      "icon": "🦄",
+      "color": "0xffd0f0",
+      "description": "전설의 유니콘. 모든 보너스 +6%.",
+      "effect": { "atkBonus": 0.06, "goldBonus": 0.06, "expBonus": 0.06, "crit": 0.06, "mentalRegenPerSec": 0.4 },
+      "unlockHint": "환생 8회 + 보스 60회 후 해금"
+    },
+    { "id": "firefly",      "name": "반딧불이", "icon": "🪲", "color": "0xfff89c", "description": "은은한 반딧불이. 멘탈 +0.3/s, EXP +8%.", "effect": { "mentalRegenPerSec": 0.3, "expBonus": 0.08 }, "unlockHint": "스테이지 35 도달" },
+    { "id": "dolphin",      "name": "돌고래",   "icon": "🐬", "color": "0x6cb0e8", "description": "친절한 돌고래. 동료 DPS +12%, 골드 +5%.", "effect": { "companionDpsMul": 0.12, "goldBonus": 0.05 }, "unlockHint": "스테이지 100 도달" },
+    { "id": "tiger",        "name": "호랑이",   "icon": "🐅", "color": "0xff8a3a", "description": "용맹한 호랑이. 탭 +15%.", "effect": { "atkBonus": 0.15 }, "unlockHint": "환생 6회 후" },
+    { "id": "elephant",     "name": "코끼리",   "icon": "🐘", "color": "0xa8a8a8", "description": "거대한 코끼리. 동료 DPS +10%, 탭 +5%.", "effect": { "companionDpsMul": 0.10, "atkBonus": 0.05 }, "unlockHint": "보스 35회 처치" },
+    { "id": "lobster",      "name": "랍스터",   "icon": "🦞", "color": "0xe85a4a", "description": "갑각의 랍스터. 크리 +7%, 탭 +5%.", "effect": { "crit": 0.07, "atkBonus": 0.05 }, "unlockHint": "스테이지 130 도달" },
+    { "id": "parrot",       "name": "앵무새",   "icon": "🦜", "color": "0x4ad6e6", "description": "수다쟁이 앵무. EXP +18%, 골드 +5%.", "effect": { "expBonus": 0.18, "goldBonus": 0.05 }, "unlockHint": "스테이지 60 도달" },
+    { "id": "seahorse",     "name": "해마",     "icon": "🦄", "color": "0xa3e3a3", "description": "꿈의 해마. 멘탈 +0.4/s, EXP +8%.", "effect": { "mentalRegenPerSec": 0.4, "expBonus": 0.08 }, "unlockHint": "격려 100회" },
+    { "id": "ice_wolf",     "name": "얼음늑대", "icon": "❄️", "color": "0x9ad8ff", "description": "한기의 얼음늑대. 크리 +6%, 탭 +6%.", "effect": { "crit": 0.06, "atkBonus": 0.06 }, "unlockHint": "스테이지 140 도달" },
+    { "id": "golden_fish",  "name": "황금잉어", "icon": "🐟", "color": "0xffd76b", "description": "행운의 황금잉어. 골드 +20%.", "effect": { "goldBonus": 0.20 }, "unlockHint": "환생 7회 후" },
+    { "id": "badger",       "name": "오소리",   "icon": "🦡", "color": "0x6a6a6a", "description": "부지런한 오소리. EXP +15%, 탭 +5%.", "effect": { "expBonus": 0.15, "atkBonus": 0.05 }, "unlockHint": "스테이지 75 도달" },
+    { "id": "shark",        "name": "상어",     "icon": "🦈", "color": "0x4a6a8a", "description": "포식자 상어. 탭 +18%.", "effect": { "atkBonus": 0.18 }, "unlockHint": "보스 45회 처치" },
+    { "id": "snail",        "name": "달팽이",   "icon": "🐌", "color": "0xa86a4a", "description": "느린 달팽이. 멘탈 +0.7/s.", "effect": { "mentalRegenPerSec": 0.7 }, "unlockHint": "격려 250회" },
+    { "id": "bird",         "name": "꼬마새",   "icon": "🐦", "color": "0xc0a4ee", "description": "활기찬 꼬마새. EXP +12%, 크리 +3%.", "effect": { "expBonus": 0.12, "crit": 0.03 }, "unlockHint": "스테이지 30 도달" },
+    { "id": "kitsune",      "name": "구미호",   "icon": "🦊", "color": "0xff5a8a", "description": "여러 꼬리의 구미호. 모든 +5%.", "effect": { "atkBonus": 0.05, "goldBonus": 0.05, "expBonus": 0.05, "crit": 0.05, "mentalRegenPerSec": 0.3 }, "unlockHint": "환생 12회 + 스테이지 200" },
+    { "id": "raven",         "name": "까마귀",       "icon": "🐦‍⬛", "color": "0x1a1a2a", "description": "검은 까마귀. 크리 +8%, EXP +6%.",          "effect": { "crit": 0.08, "expBonus": 0.06 }, "unlockHint": "보스 22회 처치" },
+    { "id": "swan",          "name": "백조",         "icon": "🦢", "color": "0xffffff", "description": "우아한 백조. 멘탈 +0.5/s, 골드 +5%.",     "effect": { "mentalRegenPerSec": 0.5, "goldBonus": 0.05 }, "unlockHint": "격려 80회" },
+    { "id": "panda_red",     "name": "레서판다",     "icon": "🦊", "color": "0xff7e3a", "description": "꼬리가 멋진 레서판다. EXP +14%, 탭 +6%.",  "effect": { "expBonus": 0.14, "atkBonus": 0.06 }, "unlockHint": "스테이지 95 도달" },
+    { "id": "raptor",        "name": "랩터",         "icon": "🦖", "color": "0x6a8a4a", "description": "재빠른 랩터. 탭 +14%, 크리 +5%.",          "effect": { "atkBonus": 0.14, "crit": 0.05 }, "unlockHint": "보스 40회 처치" },
+    { "id": "yeti",          "name": "예티",         "icon": "🦍", "color": "0xc4d8ee", "description": "설산의 예티. 동료 DPS +15%, 탭 +5%.",      "effect": { "companionDpsMul": 0.15, "atkBonus": 0.05 }, "unlockHint": "스테이지 180 도달" },
+    { "id": "salamander",    "name": "도롱뇽",       "icon": "🦎", "color": "0xff5252", "description": "불의 도롱뇽. 크리 +10%.",                   "effect": { "crit": 0.10 }, "unlockHint": "환생 9회 후" },
+    { "id": "moonrabbit",    "name": "달토끼",       "icon": "🐰", "color": "0xc0d0ff", "description": "달의 토끼. 멘탈 +0.6/s, EXP +10%.",          "effect": { "mentalRegenPerSec": 0.6, "expBonus": 0.10 }, "unlockHint": "스테이지 220 도달" },
+    { "id": "phoenix_chick", "name": "꼬마 불사조",  "icon": "🐣", "color": "0xff8a3a", "description": "어린 불사조. 탭 +12%, 멘탈 +0.4/s.",        "effect": { "atkBonus": 0.12, "mentalRegenPerSec": 0.4 }, "unlockHint": "환생 11회 후" },
+    { "id": "kraken",        "name": "크라켄",       "icon": "🐙", "color": "0x2a4a6a", "description": "심해의 크라켄. 동료 DPS +20%.",            "effect": { "companionDpsMul": 0.20 }, "unlockHint": "보스 70회 처치" },
+    { "id": "sphinx",        "name": "스핑크스",     "icon": "🦁", "color": "0xc89a4a", "description": "신비의 스핑크스. EXP +25%, 크리 +5%.",      "effect": { "expBonus": 0.25, "crit": 0.05 }, "unlockHint": "환생 15회 후" },
+    { "id": "celestial_cat", "name": "천상의 고양이","icon": "😺", "color": "0xfffbe6", "description": "별이 머문 고양이. 모든 +7%.",              "effect": { "atkBonus": 0.07, "goldBonus": 0.07, "expBonus": 0.07, "crit": 0.07, "mentalRegenPerSec": 0.5 }, "unlockHint": "환생 20회 + 스테이지 1000" },
+    { "id": "polarbear",     "name": "북극곰",       "icon": "🐻‍❄️", "color": "0xeeffff", "description": "강인한 북극곰. 동료 DPS +18%.",            "effect": { "companionDpsMul": 0.18 }, "unlockHint": "보스 90회 처치" },
+    { "id": "pegasus",       "name": "페가수스",     "icon": "🐴", "color": "0xffffff", "description": "날개 달린 말. 모든 +6%.",                 "effect": { "atkBonus": 0.06, "goldBonus": 0.06, "expBonus": 0.06, "crit": 0.06 }, "unlockHint": "환생 16회 후" },
+    { "id": "behemoth",      "name": "거수",         "icon": "🦏", "color": "0x6a4a3a", "description": "거대한 거수. 탭 +20%.",                    "effect": { "atkBonus": 0.20 }, "unlockHint": "스테이지 350 도달" },
+    { "id": "leviathan",     "name": "리바이어던",   "icon": "🐳", "color": "0x2a4a8a", "description": "심해의 왕. 골드 +25%.",                    "effect": { "goldBonus": 0.25 }, "unlockHint": "환생 17회 후" },
+    { "id": "chimera",       "name": "키메라",       "icon": "🦁", "color": "0x8a4a2a", "description": "융합된 짐승. 크리 +12%.",                  "effect": { "crit": 0.12 }, "unlockHint": "보스 130회 처치" },
+    { "id": "sky_serpent",   "name": "하늘의 뱀",    "icon": "🐉", "color": "0x4a8aaa", "description": "구름의 뱀. EXP +25%, 탭 +5%.",             "effect": { "expBonus": 0.25, "atkBonus": 0.05 }, "unlockHint": "스테이지 400 도달" },
+    { "id": "deep_squid",    "name": "심해 오징어",  "icon": "🦑", "color": "0x4a2a4a", "description": "심해의 오징어. 동료 DPS +22%.",            "effect": { "companionDpsMul": 0.22 }, "unlockHint": "스테이지 500 도달" },
+    { "id": "moth_king",     "name": "나방왕",       "icon": "🦋", "color": "0xc8a878", "description": "달빛 나방왕. 멘탈 +0.8/s, EXP +10%.",      "effect": { "mentalRegenPerSec": 0.8, "expBonus": 0.10 }, "unlockHint": "격려 500회" },
+    { "id": "world_tree",    "name": "세계수 정령",  "icon": "🌳", "color": "0x4a8a3a", "description": "세계수의 정령. 모든 +8%.",                 "effect": { "atkBonus": 0.08, "goldBonus": 0.08, "expBonus": 0.08, "crit": 0.08, "mentalRegenPerSec": 0.6 }, "unlockHint": "환생 25회 + 스테이지 1500" },
+    { "id": "godbeast",      "name": "신수",         "icon": "🦌", "color": "0xfff89c", "description": "신성한 짐승. 모든 +10%, 멘탈 +1/s.",       "effect": { "atkBonus": 0.10, "goldBonus": 0.10, "expBonus": 0.10, "crit": 0.10, "mentalRegenPerSec": 1.0 }, "unlockHint": "환생 30회 + 스테이지 2000" },
+    { "id": "pixie",         "name": "픽시",         "icon": "🧚", "color": "0xffe066", "description": "장난꾸러기 픽시. EXP +18%, 골드 +5%.",     "effect": { "expBonus": 0.18, "goldBonus": 0.05 }, "unlockHint": "스테이지 65 도달" },
+    { "id": "cerberus",      "name": "케르베로스",   "icon": "🐕", "color": "0x4a1a1a", "description": "지옥의 개. 탭 +18%, 크리 +5%.",            "effect": { "atkBonus": 0.18, "crit": 0.05 }, "unlockHint": "보스 60회 처치" },
+    { "id": "harpy",         "name": "하피",         "icon": "🦅", "color": "0xc89a4a", "description": "하늘의 날개. 동료 DPS +16%.",              "effect": { "companionDpsMul": 0.16 }, "unlockHint": "스테이지 250 도달" },
+    { "id": "merfolk",       "name": "인어",         "icon": "🧜", "color": "0x4a8acc", "description": "바다의 인어. 골드 +18%, EXP +8%.",         "effect": { "goldBonus": 0.18, "expBonus": 0.08 }, "unlockHint": "환생 13회 후" },
+    { "id": "manticore",     "name": "만티코어",     "icon": "🦁", "color": "0xc02020", "description": "전설의 만티코어. 탭 +22%.",                "effect": { "atkBonus": 0.22 }, "unlockHint": "스테이지 600 도달" },
+    { "id": "basilisk",      "name": "바실리스크",   "icon": "🐍", "color": "0x4a8a4a", "description": "독의 왕. 크리 +14%.",                       "effect": { "crit": 0.14 }, "unlockHint": "보스 110회 처치" },
+    { "id": "wyvern",        "name": "와이번",       "icon": "🐉", "color": "0x6a4a8a", "description": "비룡 와이번. 모든 +5%.",                    "effect": { "atkBonus": 0.05, "goldBonus": 0.05, "expBonus": 0.05, "crit": 0.05 }, "unlockHint": "환생 19회 후" },
+    { "id": "djinn",         "name": "지니",         "icon": "🧞", "color": "0xff8a3a", "description": "소원을 들어주는 지니. 골드 +30%.",          "effect": { "goldBonus": 0.30 }, "unlockHint": "스테이지 700 도달" },
+    { "id": "valkyrie_pet",  "name": "꼬마 발키리",  "icon": "🪽", "color": "0xfffbe6", "description": "용맹의 작은 발키리. 탭 +15%, 크리 +8%.",   "effect": { "atkBonus": 0.15, "crit": 0.08 }, "unlockHint": "보스 160회 처치" },
+    { "id": "lich_pet",      "name": "꼬마 리치",    "icon": "💀", "color": "0x4a0a4a", "description": "어린 리치. 동료 DPS +25%.",                "effect": { "companionDpsMul": 0.25 }, "unlockHint": "환생 24회 후" },
+    { "id": "godhound",      "name": "신수개",       "icon": "🐕‍🦺", "color": "0xfff89c", "description": "신을 따르는 개. 모든 +9%.",              "effect": { "atkBonus": 0.09, "goldBonus": 0.09, "expBonus": 0.09, "crit": 0.09 }, "unlockHint": "환생 27회 후" },
+    { "id": "wyrm",          "name": "오래된 와이엄","icon": "🐲", "color": "0x2a4a6a", "description": "고대 용. 탭 +30%.",                         "effect": { "atkBonus": 0.30 }, "unlockHint": "스테이지 1200 도달" },
+    { "id": "starborn",      "name": "별의 자손",    "icon": "⭐", "color": "0xfffbe6", "description": "별에서 온 자. 모든 +12%.",                  "effect": { "atkBonus": 0.12, "goldBonus": 0.12, "expBonus": 0.12, "crit": 0.12, "mentalRegenPerSec": 0.7 }, "unlockHint": "환생 35회 + 스테이지 3000" },
+    { "id": "voidkin",       "name": "공허의 자식",  "icon": "🌑", "color": "0x080020", "description": "공허에서 온 친구. 모든 +14%.",               "effect": { "atkBonus": 0.14, "goldBonus": 0.14, "expBonus": 0.14, "crit": 0.14, "mentalRegenPerSec": 0.9 }, "unlockHint": "환생 40회 + 스테이지 4000" }
+  ]
+}

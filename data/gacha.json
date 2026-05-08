@@ -1,0 +1,50 @@
+{
+  "name": "운명의 상자",
+  "rates": {
+    "common": 0.49,
+    "rare": 0.25,
+    "epic": 0.15,
+    "legendary": 0.075,
+    "mythic": 0.035
+  },
+  "rewards": {
+    "common": {
+      "type": "gold",
+      "label": "🟢 작은 보물",
+      "color": "#a3e3a3",
+      "baseGold": 100,
+      "stageMul": 50
+    },
+    "rare": {
+      "type": "gold",
+      "label": "🔵 보물 주머니",
+      "color": "#4fc3f7",
+      "baseGold": 500,
+      "stageMul": 200
+    },
+    "epic": {
+      "type": "crystals",
+      "label": "🟣 신비한 결정",
+      "color": "#cda4ff",
+      "minCrystals": 1,
+      "maxCrystals": 3
+    },
+    "legendary": {
+      "type": "equipment",
+      "label": "🟡 전설의 장비",
+      "color": "#ffd76b"
+    },
+    "mythic": {
+      "type": "package",
+      "label": "✨ 신화의 보물",
+      "color": "#ff5252",
+      "minCrystals": 5,
+      "maxCrystals": 10,
+      "baseGold": 3000,
+      "stageMul": 500
+    }
+  },
+  "freeIntervalMs": 86400000,
+  "adRollsPerDay": 2,
+  "adCooldownMs": 1800000
+}

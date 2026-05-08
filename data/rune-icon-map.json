@@ -1,0 +1,234 @@
+{
+  "rune_atk_1": {
+    "sheet": "rune_sheet_a",
+    "frame": 0
+  },
+  "rune_atk_2": {
+    "sheet": "rune_sheet_a",
+    "frame": 1
+  },
+  "rune_atk_3": {
+    "sheet": "rune_sheet_a",
+    "frame": 2
+  },
+  "rune_atk_4": {
+    "sheet": "rune_sheet_a",
+    "frame": 3
+  },
+  "rune_atk_5": {
+    "sheet": "rune_sheet_a",
+    "frame": 4
+  },
+  "rune_atk_6": {
+    "sheet": "rune_sheet_a",
+    "frame": 5
+  },
+  "rune_atk_7": {
+    "sheet": "rune_sheet_a",
+    "frame": 6
+  },
+  "rune_atk_8": {
+    "sheet": "rune_sheet_a",
+    "frame": 7
+  },
+  "rune_gold_1": {
+    "sheet": "rune_sheet_a",
+    "frame": 8
+  },
+  "rune_gold_2": {
+    "sheet": "rune_sheet_a",
+    "frame": 9
+  },
+  "rune_gold_3": {
+    "sheet": "rune_sheet_b",
+    "frame": 0
+  },
+  "rune_gold_4": {
+    "sheet": "rune_sheet_b",
+    "frame": 1
+  },
+  "rune_gold_5": {
+    "sheet": "rune_sheet_b",
+    "frame": 2
+  },
+  "rune_gold_6": {
+    "sheet": "rune_sheet_b",
+    "frame": 3
+  },
+  "rune_gold_7": {
+    "sheet": "rune_sheet_b",
+    "frame": 4
+  },
+  "rune_gold_8": {
+    "sheet": "rune_sheet_b",
+    "frame": 5
+  },
+  "rune_exp_1": {
+    "sheet": "rune_sheet_b",
+    "frame": 6
+  },
+  "rune_exp_2": {
+    "sheet": "rune_sheet_b",
+    "frame": 7
+  },
+  "rune_exp_3": {
+    "sheet": "rune_sheet_b",
+    "frame": 8
+  },
+  "rune_exp_4": {
+    "sheet": "rune_sheet_b",
+    "frame": 9
+  },
+  "rune_exp_5": {
+    "sheet": "rune_sheet_c",
+    "frame": 0
+  },
+  "rune_exp_6": {
+    "sheet": "rune_sheet_c",
+    "frame": 1
+  },
+  "rune_exp_7": {
+    "sheet": "rune_sheet_c",
+    "frame": 2
+  },
+  "rune_exp_8": {
+    "sheet": "rune_sheet_c",
+    "frame": 3
+  },
+  "rune_crit_1": {
+    "sheet": "rune_sheet_c",
+    "frame": 4
+  },
+  "rune_crit_2": {
+    "sheet": "rune_sheet_c",
+    "frame": 5
+  },
+  "rune_crit_3": {
+    "sheet": "rune_sheet_c",
+    "frame": 6
+  },
+  "rune_crit_4": {
+    "sheet": "rune_sheet_c",
+    "frame": 7
+  },
+  "rune_crit_5": {
+    "sheet": "rune_sheet_c",
+    "frame": 8
+  },
+  "rune_crit_6": {
+    "sheet": "rune_sheet_c",
+    "frame": 9
+  },
+  "rune_men_1": {
+    "sheet": "rune_sheet_d",
+    "frame": 0
+  },
+  "rune_men_2": {
+    "sheet": "rune_sheet_d",
+    "frame": 1
+  },
+  "rune_men_3": {
+    "sheet": "rune_sheet_d",
+    "frame": 2
+  },
+  "rune_men_4": {
+    "sheet": "rune_sheet_d",
+    "frame": 3
+  },
+  "rune_reg_1": {
+    "sheet": "rune_sheet_d",
+    "frame": 4
+  },
+  "rune_reg_2": {
+    "sheet": "rune_sheet_d",
+    "frame": 5
+  },
+  "rune_reg_3": {
+    "sheet": "rune_sheet_d",
+    "frame": 6
+  },
+  "rune_reg_4": {
+    "sheet": "rune_sheet_d",
+    "frame": 7
+  },
+  "rune_comp_1": {
+    "sheet": "rune_sheet_d",
+    "frame": 8
+  },
+  "rune_comp_2": {
+    "sheet": "rune_sheet_d",
+    "frame": 9
+  },
+  "rune_comp_3": {
+    "sheet": "rune_sheet_e",
+    "frame": 0
+  },
+  "rune_comp_4": {
+    "sheet": "rune_sheet_e",
+    "frame": 1
+  },
+  "rune_boss_1": {
+    "sheet": "rune_sheet_e",
+    "frame": 2
+  },
+  "rune_boss_2": {
+    "sheet": "rune_sheet_e",
+    "frame": 3
+  },
+  "rune_boss_3": {
+    "sheet": "rune_sheet_e",
+    "frame": 4
+  },
+  "rune_critmul_1": {
+    "sheet": "rune_sheet_e",
+    "frame": 5
+  },
+  "rune_critmul_2": {
+    "sheet": "rune_sheet_e",
+    "frame": 6
+  },
+  "rune_critmul_3": {
+    "sheet": "rune_sheet_e",
+    "frame": 7
+  },
+  "rune_multi_1": {
+    "sheet": "rune_sheet_e",
+    "frame": 8
+  },
+  "rune_multi_2": {
+    "sheet": "rune_sheet_e",
+    "frame": 9
+  },
+  "rune_multi_3": {
+    "sheet": "rune_sheet_f",
+    "frame": 0
+  },
+  "rune_void": {
+    "sheet": "rune_sheet_f",
+    "frame": 1
+  },
+  "rune_dawn": {
+    "sheet": "rune_sheet_f",
+    "frame": 2
+  },
+  "rune_storm": {
+    "sheet": "rune_sheet_f",
+    "frame": 3
+  },
+  "rune_eternity": {
+    "sheet": "rune_sheet_f",
+    "frame": 4
+  },
+  "rune_genesis": {
+    "sheet": "rune_sheet_f",
+    "frame": 5
+  },
+  "rune_apex": {
+    "sheet": "rune_sheet_f",
+    "frame": 6
+  },
+  "rune_omega": {
+    "sheet": "rune_sheet_f",
+    "frame": 7
+  }
+}

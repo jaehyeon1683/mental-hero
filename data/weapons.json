@@ -1,0 +1,67 @@
+{
+  "wood_sword": {
+    "id": "wood_sword",
+    "name": "나무검",
+    "tier": 1,
+    "baseDmg": 1,
+    "buyCost": 0,
+    "upgradeCostBase": 12,
+    "upgradeCostMul": 1.18,
+    "perLevelMul": 1.10,
+    "maxLevel": 40,
+    "color": "0xCD853F",
+    "next": "iron_sword"
+  },
+  "iron_sword": {
+    "id": "iron_sword",
+    "name": "철검",
+    "tier": 2,
+    "baseDmg": 8,
+    "buyCost": 800,
+    "upgradeCostBase": 80,
+    "upgradeCostMul": 1.18,
+    "perLevelMul": 1.10,
+    "maxLevel": 50,
+    "color": "0xBDC3C7",
+    "next": "steel_sword"
+  },
+  "steel_sword": {
+    "id": "steel_sword",
+    "name": "강철검",
+    "tier": 3,
+    "baseDmg": 50,
+    "buyCost": 8000,
+    "upgradeCostBase": 600,
+    "upgradeCostMul": 1.20,
+    "perLevelMul": 1.11,
+    "maxLevel": 50,
+    "color": "0x95A5A6",
+    "next": "magic_sword"
+  },
+  "magic_sword": {
+    "id": "magic_sword",
+    "name": "마법검",
+    "tier": 4,
+    "baseDmg": 280,
+    "buyCost": 70000,
+    "upgradeCostBase": 5000,
+    "upgradeCostMul": 1.21,
+    "perLevelMul": 1.11,
+    "maxLevel": 50,
+    "color": "0x4FC3F7",
+    "next": "legend_sword"
+  },
+  "legend_sword": {
+    "id": "legend_sword",
+    "name": "전설검",
+    "tier": 5,
+    "baseDmg": 1500,
+    "buyCost": 600000,
+    "upgradeCostBase": 40000,
+    "upgradeCostMul": 1.20,
+    "perLevelMul": 1.12,
+    "maxLevel": 90,
+    "color": "0xFFD700",
+    "next": null
+  }
+}

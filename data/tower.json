@@ -1,0 +1,16 @@
+{
+  "name": "용기의 탑",
+  "description": "겁쟁이 용사의 도전. 5분 동안 얼마나 올라갈 수 있을까?",
+  "config": {
+    "totalSec": 300,
+    "baseHp": 80,
+    "hpMul": 1.42,
+    "autoTapsPerSec": 4,
+    "rewardCrystalPerLayer": 0.6,
+    "rewardGoldPerLayer": 200,
+    "rewardCrystalBonusEvery5": 4,
+    "freeIntervalMs": 86400000,
+    "extraEntryCost": 5,
+    "extraPerDay": 2
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "tap_dmg": {
+    "id": "tap_dmg",
+    "name": "탭 강화 훈련",
+    "description": "탭당 데미지 +5%",
+    "baseCost": 30,
+    "costMul": 1.18,
+    "effect": "tapDmgMul",
+    "perLevel": 0.05,
+    "maxLevel": 200
+  },
+  "hp_max": {
+    "id": "hp_max",
+    "name": "체력 단련",
+    "description": "최대 HP +10",
+    "baseCost": 50,
+    "costMul": 1.20,
+    "effect": "hpMaxAdd",
+    "perLevel": 10,
+    "maxLevel": 100
+  },
+  "crit_rate": {
+    "id": "crit_rate",
+    "name": "집중력",
+    "description": "크리티컬 확률 +0.5%",
+    "baseCost": 200,
+    "costMul": 1.22,
+    "effect": "critAdd",
+    "perLevel": 0.005,
+    "maxLevel": 60
+  },
+  "gold_bonus": {
+    "id": "gold_bonus",
+    "name": "협상의 기술",
+    "description": "골드 획득 +3%",
+    "baseCost": 150,
+    "costMul": 1.20,
+    "effect": "goldBonus",
+    "perLevel": 0.03,
+    "maxLevel": 80
+  },
+  "mental_max": {
+    "id": "mental_max",
+    "name": "강심장 훈련",
+    "description": "최대 멘탈 +1",
+    "baseCost": 400,
+    "costMul": 1.25,
+    "effect": "mentalMaxAdd",
+    "perLevel": 1,
+    "maxLevel": 100
+  },
+  "mental_regen": {
+    "id": "mental_regen",
+    "name": "명상",
+    "description": "멘탈 자동 회복 +0.1/초",
+    "baseCost": 800,
+    "costMul": 1.25,
+    "effect": "mentalRegen",
+    "perLevel": 0.1,
+    "maxLevel": 50
+  }
+}

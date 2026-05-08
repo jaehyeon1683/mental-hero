@@ -1,0 +1,96 @@
+{
+  "max": 100,
+  "start": 85,
+  "decay": {
+    "weakHit": 1.6,
+    "normalHit": 3,
+    "strongHit": 5,
+    "eliteHit": 7,
+    "bossPresence": 15,
+    "bossHit": 8,
+    "missChain3": 5,
+    "companionDown": 10,
+    "fatiguePerSec": 0.045
+  },
+  "recovery": {
+    "weakKill": 1,
+    "normalKill": 2,
+    "strongKill": 3,
+    "eliteKill": 5,
+    "bossKill": 40,
+    "levelUp": 20,
+    "encourage": 9,
+    "bardTickPer10s": 2,
+    "equip": 10,
+    "selfHypnosis": 50,
+    "rebirthBonusPerCount": 5,
+    "offlineRestPerHour": 30
+  },
+  "tiers": [
+    {
+      "key": "awake",
+      "min": 100,
+      "max": 100,
+      "name": "각성",
+      "atkMul": 1.5,
+      "critMul": 2.0,
+      "missAdd": 0,
+      "color": "0xFFEB3B"
+    },
+    {
+      "key": "normal",
+      "min": 80,
+      "max": 99.99,
+      "name": "정상",
+      "atkMul": 1.0,
+      "critMul": 1.0,
+      "missAdd": 0,
+      "color": "0x4FC3F7"
+    },
+    {
+      "key": "tense",
+      "min": 50,
+      "max": 79.99,
+      "name": "긴장",
+      "atkMul": 1.0,
+      "critMul": 1.0,
+      "missAdd": 0.05,
+      "color": "0x7E57C2"
+    },
+    {
+      "key": "danger",
+      "min": 20,
+      "max": 49.99,
+      "name": "위험",
+      "atkMul": 0.5,
+      "critMul": 1.0,
+      "missAdd": 0.20,
+      "color": "0xFF9800"
+    },
+    {
+      "key": "fear",
+      "min": 0.01,
+      "max": 19.99,
+      "name": "공포",
+      "atkMul": 0.25,
+      "critMul": 1.0,
+      "missAdd": 0.40,
+      "color": "0xE53935"
+    },
+    {
+      "key": "flee",
+      "min": 0,
+      "max": 0,
+      "name": "도망",
+      "atkMul": 0,
+      "critMul": 0,
+      "missAdd": 1.0,
+      "color": "0x6A1B1B"
+    }
+  ],
+  "encourageCooldownMs": 13000,
+  "fleeStageBack": 2,
+  "fleeMentalRecover": 30,
+  "awakeBonusMs": 5000,
+  "offlineCapHours": 12
+}

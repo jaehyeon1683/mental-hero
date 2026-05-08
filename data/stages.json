@@ -1,0 +1,231 @@
+{
+  "config": {
+    "enemiesPerStage": 10,
+    "hpScaling": 1.115,
+    "atkScaling": 1.058,
+    "rewardScaling": 1.145,
+    "bossEveryStage": 10
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "name": "마을 근처 숲",
+      "minStage": 1,
+      "maxStage": 10,
+      "enemies": ["slime", "mushroom", "squirrel", "bandit_rabbit", "clover_wolf", "blood_imp", "dawn_sprite"],
+      "boss": "forest_lord",
+      "intro": "그... 그래도 슬라임 정도는...",
+      "bgColor": "0x4A7C59",
+      "groundColor": "0x6B4F35"
+    },
+    {
+      "id": 2,
+      "name": "고블린 동굴",
+      "minStage": 11,
+      "maxStage": 30,
+      "enemies": ["goblin", "bat", "spider", "cave_imp", "stone_goblin", "shadow_bat"],
+      "boss": "goblin_chief",
+      "intro": "동... 동굴은 좀 무섭지 않아요...?",
+      "bgColor": "0x2C2C44",
+      "groundColor": "0x3D2F26"
+    },
+    {
+      "id": 3,
+      "name": "해골 묘지",
+      "minStage": 31,
+      "maxStage": 60,
+      "enemies": ["skeleton", "zombie", "ghost", "mummy", "rotten_skeleton", "blood_spider"],
+      "boss": "lich",
+      "intro": "해...해골이 움직여!!!",
+      "bgColor": "0x3B3160",
+      "groundColor": "0x2A1F3A"
+    },
+    {
+      "id": 4,
+      "name": "화산 던전",
+      "minStage": 61,
+      "maxStage": 100,
+      "enemies": ["fire_spirit", "lava_golem", "lava_imp", "magma_eel", "magma_imp", "ash_phantom"],
+      "boss": "ifrit",
+      "intro": "여기 너무 뜨거워... 집에 가고 싶다...",
+      "bgColor": "0x5A1F1F",
+      "groundColor": "0x6E2A0E"
+    },
+    {
+      "id": 5,
+      "name": "마왕성",
+      "minStage": 101,
+      "maxStage": 150,
+      "enemies": ["demon", "demon_guard", "shadow_assassin", "hellhound", "demon_imp", "demon_warrior"],
+      "boss": "demon_king",
+      "intro": "마... 마왕님, 저 그냥 평범하게 살고 싶었는데...",
+      "bgColor": "0x1B0F2B",
+      "groundColor": "0x0E0618"
+    },
+    {
+      "id": 6,
+      "name": "영혼의 평원",
+      "minStage": 151,
+      "maxStage": 200,
+      "enemies": ["soul_chain", "wraith", "phantom", "lost_soul", "soul_eater"],
+      "boss": "necromancer",
+      "intro": "마왕 다음에도... 또 있는 거야...?",
+      "bgColor": "0x2d1a4a",
+      "groundColor": "0x1a0d2a"
+    },
+    {
+      "id": 7,
+      "name": "시간의 균열",
+      "minStage": 201,
+      "maxStage": 280,
+      "enemies": ["time_spirit", "rift_beast", "old_god", "chrono_serpent", "rift_imp"],
+      "boss": "time_tyrant",
+      "intro": "이런 곳... 책에서도 못 봤어.",
+      "bgColor": "0x14304a",
+      "groundColor": "0x0a1a2a"
+    },
+    {
+      "id": 8,
+      "name": "무한의 끝",
+      "minStage": 281,
+      "maxStage": 380,
+      "enemies": ["void_eye", "end_seer", "infinite_horde", "entropy_lord", "void_specter"],
+      "boss": "true_demon_king",
+      "intro": "여기가 끝이야... 아니면 시작인가?",
+      "bgColor": "0x080414",
+      "groundColor": "0x000000"
+    },
+    {
+      "id": 9,
+      "name": "차원의 균열",
+      "minStage": 381,
+      "maxStage": 500,
+      "enemies": ["void_walker", "dimension_serpent", "paradox_imp", "rift_phantom", "mirror_lord", "mirror_demon"],
+      "boss": "dimension_warden",
+      "intro": "차원이 갈라진다. 진짜 마왕도 아니었던 거야...?",
+      "bgColor": "0x1a0a3a",
+      "groundColor": "0x080418"
+    },
+    {
+      "id": 10,
+      "name": "망각의 도서관",
+      "minStage": 501,
+      "maxStage": 650,
+      "enemies": ["forgotten_scribe", "ink_demon", "page_eater", "lost_archivist", "silence_keeper", "ink_phantom"],
+      "boss": "forgotten_lord",
+      "intro": "기록되지 않은 자들이 있다. 잊혀진 모든 것의 무덤.",
+      "bgColor": "0x2a1a3a",
+      "groundColor": "0x180a28"
+    },
+    {
+      "id": 11,
+      "name": "별의 무덤",
+      "minStage": 651,
+      "maxStage": 850,
+      "enemies": ["starless_one", "nebula_terror", "comet_rider", "gravity_titan", "supernova_remnant", "starforged"],
+      "boss": "star_eater",
+      "intro": "별들이 죽어 있다. 우주가 흐느낀다.",
+      "bgColor": "0x0a1a4a",
+      "groundColor": "0x05082a"
+    },
+    {
+      "id": 12,
+      "name": "우주의 끝",
+      "minStage": 851,
+      "maxStage": 1100,
+      "enemies": ["dark_matter", "big_crunch", "omega_void", "primordial_chaos", "cosmic_devourer", "void_horror"],
+      "boss": "cosmic_creator",
+      "intro": "여기엔... 아무것도 없다. 그리고 모든 것이 있다.",
+      "bgColor": "0x000005",
+      "groundColor": "0x000000"
+    },
+    {
+      "id": 13,
+      "name": "차원 너머의 정원",
+      "minStage": 1101,
+      "maxStage": 1400,
+      "enemies": ["bloom_horror", "thorn_serpent", "petal_wraith", "garden_keeper", "verdant_titan", "garden_imp"],
+      "boss": "eden_warden",
+      "intro": "끝 너머에 정원이 있었다. 평화로운 듯, 무서운 듯.",
+      "bgColor": "0x1a4a2a",
+      "groundColor": "0x0a2a18"
+    },
+    {
+      "id": 14,
+      "name": "망각된 신들의 영토",
+      "minStage": 1401,
+      "maxStage": 1700,
+      "enemies": ["forsaken_god", "ruined_seraph", "fallen_titan", "hollow_oracle", "broken_idol", "fragment_god"],
+      "boss": "deity_killer",
+      "intro": "신들이 잊혀진 곳. 신을 죽인 자가 다스린다.",
+      "bgColor": "0x4a1a3a",
+      "groundColor": "0x2a0a18"
+    },
+    {
+      "id": 15,
+      "name": "시간의 끝",
+      "minStage": 1701,
+      "maxStage": 2200,
+      "enemies": ["chrono_lord", "epoch_guardian", "moment_eater", "future_echo", "past_phantom"],
+      "boss": "time_devourer",
+      "intro": "시간조차 흐르지 않는다. 흘러야 할 곳이 없으니까.",
+      "bgColor": "0x2a4a6a",
+      "groundColor": "0x18283a"
+    },
+    {
+      "id": 16,
+      "name": "진정한 무한",
+      "minStage": 2201,
+      "maxStage": 2700,
+      "enemies": ["beyond_one", "infinity_serpent", "endless_will", "true_void", "absolute_zero"],
+      "boss": "the_one",
+      "intro": "끝의 끝의 끝의 끝... 이제는 두려움도 호기심이 된다.",
+      "bgColor": "0x000000",
+      "groundColor": "0x080010"
+    },
+    {
+      "id": 17,
+      "name": "다중 우주",
+      "minStage": 2701,
+      "maxStage": 3300,
+      "enemies": ["multiverse_echo", "parallel_self", "alternate_demon", "what_if_lord", "branching_horror"],
+      "boss": "multiverse_king",
+      "intro": "수많은 나, 수많은 이야기. 그 모두를 헤쳐가야 한다.",
+      "bgColor": "0x4a2a8a",
+      "groundColor": "0x2a1a4a"
+    },
+    {
+      "id": 18,
+      "name": "이야기의 끝",
+      "minStage": 3301,
+      "maxStage": 4000,
+      "enemies": ["narrator", "plot_devourer", "epilogue_keeper", "story_ender", "blank_page"],
+      "boss": "the_author",
+      "intro": "이야기를 끝내려는 자가 있다. 우리의 이야기를.",
+      "bgColor": "0x6a4a2a",
+      "groundColor": "0x4a2a18"
+    },
+    {
+      "id": 19,
+      "name": "진리의 영역",
+      "minStage": 4001,
+      "maxStage": 5000,
+      "enemies": ["truth_seeker", "lie_devourer", "paradox_walker", "axiom_breaker", "logic_titan"],
+      "boss": "absolute_truth",
+      "intro": "진리란 무엇인가? 그것도 또 다른 두려움일 뿐.",
+      "bgColor": "0x2a4a8a",
+      "groundColor": "0x18283a"
+    },
+    {
+      "id": 20,
+      "name": "근원",
+      "minStage": 5001,
+      "maxStage": 9999,
+      "enemies": ["origin_shard", "source_walker", "first_word", "final_silence", "alpha_omega"],
+      "boss": "the_source",
+      "intro": "모든 것의 시작. 그리고 끝. 그리고 새로운 시작.",
+      "bgColor": "0xfffbe6",
+      "groundColor": "0xc4a878"
+    }
+  ]
+}

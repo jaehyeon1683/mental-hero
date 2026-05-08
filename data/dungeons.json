@@ -1,0 +1,40 @@
+{
+  "mine": {
+    "name": "황금 광산",
+    "icon": "⛏️",
+    "intervalMs": 86400000,
+    "rewardGoldBase": 100000,
+    "rewardGoldPerStage": 50000,
+    "rewardCrystalsBase": 5,
+    "rewardCrystalsPerRebirth": 1,
+    "description": "매일 1회 자동 채굴. 골드와 결정을 채굴한다."
+  },
+  "abyss": {
+    "name": "심연의 던전",
+    "icon": "🕳️",
+    "intervalMs": 86400000,
+    "baseHp": 1000000,
+    "hpMul": 1.6,
+    "totalSec": 600,
+    "tapsPerSec": 5,
+    "rewardCrystalsPerLayer": 1,
+    "rewardGoldPerLayer": 100000,
+    "milestones": [
+      { "layer": 5,  "crystals": 5,  "gold": 500000 },
+      { "layer": 10, "crystals": 12, "gold": 2000000 },
+      { "layer": 20, "crystals": 30, "gold": 8000000 },
+      { "layer": 50, "crystals": 100, "gold": 50000000 }
+    ],
+    "description": "매일 1회 자동 도전. 도달층 비례 보상."
+  },
+  "raid": {
+    "name": "주간 보스 레이드",
+    "icon": "👹",
+    "intervalMs": 604800000,
+    "bossHp": 1000000000,
+    "rewardCrystalsBase": 50,
+    "rewardCrystalsPer10Pct": 10,
+    "rewardGoldBase": 5000000,
+    "description": "주 1회 거대 보스 레이드. 데미지% 비례 보상."
+  }
+}

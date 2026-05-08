@@ -1,0 +1,175 @@
+{
+  "perDay": 3,
+  "pool": [
+    {
+      "id": "kill_count_50",
+      "name": "용기의 첫 발걸음",
+      "description": "오늘 50마리 처치",
+      "type": "kill_count",
+      "target": 50,
+      "reward": { "gold": 200 }
+    },
+    {
+      "id": "kill_count_200",
+      "name": "익숙해진 검술",
+      "description": "오늘 200마리 처치",
+      "type": "kill_count",
+      "target": 200,
+      "reward": { "gold": 800 }
+    },
+    {
+      "id": "kill_count_500",
+      "name": "끊임없는 사냥",
+      "description": "오늘 500마리 처치",
+      "type": "kill_count",
+      "target": 500,
+      "reward": { "gold": 2200 }
+    },
+    {
+      "id": "boss_2",
+      "name": "보스 헌터",
+      "description": "오늘 보스 2회 처치",
+      "type": "boss_kill",
+      "target": 2,
+      "reward": { "gold": 1500 }
+    },
+    {
+      "id": "boss_5",
+      "name": "노련한 보스 헌터",
+      "description": "오늘 보스 5회 처치",
+      "type": "boss_kill",
+      "target": 5,
+      "reward": { "gold": 5000 }
+    },
+    {
+      "id": "stage_5",
+      "name": "탐험가",
+      "description": "오늘 5스테이지 진행",
+      "type": "stage_progress",
+      "target": 5,
+      "reward": { "gold": 500 }
+    },
+    {
+      "id": "stage_15",
+      "name": "원정",
+      "description": "오늘 15스테이지 진행",
+      "type": "stage_progress",
+      "target": 15,
+      "reward": { "gold": 1800 }
+    },
+    {
+      "id": "damage_50k",
+      "name": "맹공",
+      "description": "오늘 5만 데미지",
+      "type": "damage_total",
+      "target": 50000,
+      "reward": { "gold": 700 }
+    },
+    {
+      "id": "damage_500k",
+      "name": "압도적 화력",
+      "description": "오늘 50만 데미지",
+      "type": "damage_total",
+      "target": 500000,
+      "reward": { "gold": 3000 }
+    },
+    {
+      "id": "encourage_10",
+      "name": "응원의 목소리",
+      "description": "오늘 격려 10회",
+      "type": "encourage",
+      "target": 10,
+      "reward": { "gold": 300 }
+    },
+    {
+      "id": "encourage_25",
+      "name": "끊임없는 응원",
+      "description": "오늘 격려 25회",
+      "type": "encourage",
+      "target": 25,
+      "reward": { "gold": 900 }
+    },
+    {
+      "id": "no_flee_5min",
+      "name": "꺾이지 않는 마음",
+      "description": "4분간 도망 없이 전투",
+      "type": "no_flee_time",
+      "target": 240,
+      "reward": { "gold": 700 }
+    },
+    {
+      "id": "mental_high_3min",
+      "name": "평정심",
+      "description": "멘탈 80% 이상 3분 유지",
+      "type": "mental_high_time",
+      "target": 180,
+      "reward": { "gold": 500 }
+    },
+    {
+      "id": "gold_earn_5k",
+      "name": "재물의 시대",
+      "description": "오늘 골드 5,000 획득",
+      "type": "gold_earn",
+      "target": 5000,
+      "reward": { "gold": 1000 }
+    },
+    {
+      "id": "gold_earn_50k",
+      "name": "부의 축적",
+      "description": "오늘 골드 50,000 획득",
+      "type": "gold_earn",
+      "target": 50000,
+      "reward": { "gold": 5000 }
+    },
+    {
+      "id": "kill_count_1k",
+      "name": "사냥의 신",
+      "description": "오늘 1,000마리 처치",
+      "type": "kill_count",
+      "target": 1000,
+      "reward": { "gold": 5500 }
+    },
+    {
+      "id": "stage_30",
+      "name": "장거리 원정",
+      "description": "오늘 30스테이지 진행",
+      "type": "stage_progress",
+      "target": 30,
+      "reward": { "gold": 4500 }
+    },
+    {
+      "id": "damage_5m",
+      "name": "재앙의 일격",
+      "description": "오늘 500만 데미지",
+      "type": "damage_total",
+      "target": 5000000,
+      "reward": { "gold": 8000 }
+    },
+    {
+      "id": "encourage_50",
+      "name": "내면의 동반자",
+      "description": "오늘 격려 50회",
+      "type": "encourage",
+      "target": 50,
+      "reward": { "gold": 1800 }
+    },
+    { "id": "kill_2k",       "name": "엄청난 학살",       "description": "오늘 2,000마리 처치",   "type": "kill_count",     "target": 2000,    "reward": { "gold": 12000 } },
+    { "id": "kill_5k",       "name": "거대한 사냥",       "description": "오늘 5,000마리 처치",   "type": "kill_count",     "target": 5000,    "reward": { "gold": 35000 } },
+    { "id": "boss_10",       "name": "보스 10연속",       "description": "오늘 보스 10회 처치",   "type": "boss_kill",      "target": 10,      "reward": { "gold": 18000 } },
+    { "id": "boss_20",       "name": "보스의 종결자",     "description": "오늘 보스 20회 처치",   "type": "boss_kill",      "target": 20,      "reward": { "gold": 50000 } },
+    { "id": "stage_50",      "name": "쉬지 않는 발걸음",  "description": "오늘 50스테이지 진행",   "type": "stage_progress", "target": 50,      "reward": { "gold": 12000 } },
+    { "id": "damage_50m",    "name": "오천만 파괴",       "description": "오늘 5천만 데미지",     "type": "damage_total",   "target": 50000000, "reward": { "gold": 35000 } },
+    { "id": "damage_500m",   "name": "5억의 화염",        "description": "오늘 5억 데미지",       "type": "damage_total",   "target": 500000000, "reward": { "gold": 120000 } },
+    { "id": "encourage_100", "name": "끊임없는 격려",     "description": "오늘 격려 100회",       "type": "encourage",      "target": 100,     "reward": { "gold": 5000 } },
+    { "id": "no_flee_10min", "name": "두려움 없는 10분",  "description": "도망 없이 10분 유지",   "type": "no_flee_time",   "target": 600,     "reward": { "gold": 8000, "crystals": 1 } },
+    { "id": "high_mental_5", "name": "각성의 5분",        "description": "멘탈 80+ 5분 유지",     "type": "mental_high_time", "target": 300, "reward": { "gold": 6000 } },
+    { "id": "gold_100k",     "name": "10만 골드",         "description": "오늘 골드 100,000 획득", "type": "gold_earn",      "target": 100000,  "reward": { "gold": 8000 } },
+    { "id": "gold_1m",       "name": "백만장자",          "description": "오늘 골드 1,000,000 획득", "type": "gold_earn",    "target": 1000000, "reward": { "gold": 50000, "crystals": 1 } },
+    { "id": "kill_10k",      "name": "만 마리 처치",      "description": "오늘 10,000마리 처치",     "type": "kill_count",     "target": 10000,   "reward": { "gold": 80000, "crystals": 1 } },
+    { "id": "boss_50",       "name": "보스 50",           "description": "오늘 보스 50회 처치",     "type": "boss_kill",      "target": 50,      "reward": { "gold": 200000, "crystals": 3 } },
+    { "id": "stage_100",     "name": "백 스테이지",       "description": "오늘 100스테이지 진행",   "type": "stage_progress", "target": 100,     "reward": { "gold": 50000, "crystals": 1 } },
+    { "id": "damage_5b",     "name": "50억 파괴",         "description": "오늘 50억 데미지",        "type": "damage_total",   "target": 5000000000, "reward": { "gold": 500000, "crystals": 5 } },
+    { "id": "encourage_500", "name": "응원의 화신",       "description": "오늘 격려 500회",          "type": "encourage",      "target": 500,     "reward": { "gold": 30000, "crystals": 2 } },
+    { "id": "gold_10m",      "name": "천만 골드",         "description": "오늘 골드 10,000,000 획득","type": "gold_earn",     "target": 10000000, "reward": { "gold": 500000, "crystals": 5 } }
+  ]
+}

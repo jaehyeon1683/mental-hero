@@ -1,0 +1,120 @@
+{
+  "active": {
+    "power_slash": {
+      "id": "power_slash",
+      "name": "파워 슬래시",
+      "type": "active",
+      "cooldownMs": 8000,
+      "effect": "burst",
+      "tapDmgMul": 8,
+      "unlockChapter": 1
+    },
+    "all_strike": {
+      "id": "all_strike",
+      "name": "전체 공격",
+      "type": "active",
+      "cooldownMs": 18000,
+      "effect": "all",
+      "tapDmgMul": 4,
+      "hitsAll": true,
+      "unlockChapter": 2
+    },
+    "self_hypnosis": {
+      "id": "self_hypnosis",
+      "name": "자기최면",
+      "type": "active",
+      "cooldownMs": 30000,
+      "effect": "mental",
+      "mentalRecover": 50,
+      "unlockChapter": 2
+    },
+    "battle_cry": {
+      "id": "battle_cry",
+      "name": "동료 총공격",
+      "type": "active",
+      "cooldownMs": 24000,
+      "effect": "buff",
+      "companionDpsMul": 3,
+      "buffMs": 6000,
+      "unlockChapter": 3
+    }
+  },
+  "passive": {
+    "iron_heart": {
+      "id": "iron_heart",
+      "name": "강심장",
+      "effect": "mental_max_add",
+      "value": 24,
+      "cost": 200
+    },
+    "dull_sense": {
+      "id": "dull_sense",
+      "name": "둔감력",
+      "effect": "mental_dmg_reduce",
+      "value": 0.20,
+      "cost": 500
+    },
+    "self_assure": {
+      "id": "self_assure",
+      "name": "자기암시",
+      "effect": "mental_regen",
+      "value": 0.5,
+      "cost": 800
+    },
+    "victory_memory": {
+      "id": "victory_memory",
+      "name": "승리의 기억",
+      "effect": "boss_mental_bonus",
+      "value": 2.0,
+      "cost": 1500
+    },
+    "battle_intuition": {
+      "id": "battle_intuition",
+      "name": "전투 직감",
+      "description": "크리티컬 확률 +5%",
+      "effect": "crit_add",
+      "value": 0.05,
+      "cost": 3000
+    },
+    "gold_finger": {
+      "id": "gold_finger",
+      "name": "황금 손가락",
+      "description": "골드 획득 +10%",
+      "effect": "gold_bonus",
+      "value": 0.10,
+      "cost": 5000
+    },
+    "experience_eye": {
+      "id": "experience_eye",
+      "name": "경험의 눈",
+      "description": "EXP +15%",
+      "effect": "exp_bonus",
+      "value": 0.15,
+      "cost": 8000
+    },
+    "iron_focus": {
+      "id": "iron_focus",
+      "name": "강철 집중",
+      "description": "탭 데미지 +8%",
+      "effect": "atk_bonus",
+      "value": 0.08,
+      "cost": 12000
+    },
+    "second_wind": {
+      "id": "second_wind",
+      "name": "두 번째 호흡",
+      "description": "최대 HP +200",
+      "effect": "hp_max_add",
+      "value": 200,
+      "cost": 20000
+    },
+    "veteran_mind": {
+      "id": "veteran_mind",
+      "name": "베테랑의 정신",
+      "description": "최대 멘탈 +30",
+      "effect": "mental_max_add",
+      "value": 30,
+      "cost": 35000
+    }
+  }
+}

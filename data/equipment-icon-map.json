@@ -1,0 +1,438 @@
+{
+  "armor_cloth": {
+    "sheet": "armor_sheet_a",
+    "frame": 0
+  },
+  "armor_leather": {
+    "sheet": "armor_sheet_a",
+    "frame": 1
+  },
+  "armor_chain": {
+    "sheet": "armor_sheet_a",
+    "frame": 2
+  },
+  "armor_dragon": {
+    "sheet": "armor_sheet_a",
+    "frame": 3
+  },
+  "ring_lucky": {
+    "sheet": "armor_sheet_a",
+    "frame": 4
+  },
+  "ring_critical": {
+    "sheet": "armor_sheet_a",
+    "frame": 5
+  },
+  "ring_focus": {
+    "sheet": "armor_sheet_a",
+    "frame": 6
+  },
+  "amulet_calm": {
+    "sheet": "armor_sheet_a",
+    "frame": 7
+  },
+  "amulet_courage": {
+    "sheet": "armor_sheet_a",
+    "frame": 8
+  },
+  "amulet_focus_breath": {
+    "sheet": "armor_sheet_a",
+    "frame": 9
+  },
+  "amulet_resolve": {
+    "sheet": "armor_sheet_b",
+    "frame": 0
+  },
+  "amulet_hero_heart": {
+    "sheet": "armor_sheet_b",
+    "frame": 1
+  },
+  "amulet_silent_courage": {
+    "sheet": "armor_sheet_b",
+    "frame": 2
+  },
+  "armor_soul": {
+    "sheet": "armor_sheet_b",
+    "frame": 3
+  },
+  "amulet_time": {
+    "sheet": "armor_sheet_b",
+    "frame": 4
+  },
+  "ring_infinity": {
+    "sheet": "armor_sheet_b",
+    "frame": 5
+  },
+  "armor_infinity": {
+    "sheet": "armor_sheet_b",
+    "frame": 6
+  },
+  "amulet_eternal": {
+    "sheet": "armor_sheet_b",
+    "frame": 7
+  },
+  "ring_pet_bond": {
+    "sheet": "armor_sheet_b",
+    "frame": 8
+  },
+  "armor_phoenix": {
+    "sheet": "armor_sheet_b",
+    "frame": 9
+  },
+  "amulet_starlight": {
+    "sheet": "armor_sheet_c",
+    "frame": 0
+  },
+  "amulet_variant_hunter": {
+    "sheet": "armor_sheet_c",
+    "frame": 1
+  },
+  "ring_treasure": {
+    "sheet": "armor_sheet_c",
+    "frame": 2
+  },
+  "armor_studded": {
+    "sheet": "armor_sheet_c",
+    "frame": 3
+  },
+  "armor_plate": {
+    "sheet": "armor_sheet_c",
+    "frame": 4
+  },
+  "armor_mythril": {
+    "sheet": "armor_sheet_c",
+    "frame": 5
+  },
+  "armor_obsidian": {
+    "sheet": "armor_sheet_c",
+    "frame": 6
+  },
+  "armor_celestial": {
+    "sheet": "armor_sheet_c",
+    "frame": 7
+  },
+  "armor_void_warden": {
+    "sheet": "armor_sheet_c",
+    "frame": 8
+  },
+  "armor_starforge": {
+    "sheet": "armor_sheet_c",
+    "frame": 9
+  },
+  "ring_swift": {
+    "sheet": "armor_sheet_d",
+    "frame": 0
+  },
+  "ring_giant": {
+    "sheet": "armor_sheet_d",
+    "frame": 1
+  },
+  "ring_silver_moon": {
+    "sheet": "armor_sheet_d",
+    "frame": 2
+  },
+  "ring_dragon": {
+    "sheet": "armor_sheet_d",
+    "frame": 3
+  },
+  "ring_void": {
+    "sheet": "armor_sheet_d",
+    "frame": 4
+  },
+  "ring_starlit": {
+    "sheet": "armor_sheet_d",
+    "frame": 5
+  },
+  "amulet_speed": {
+    "sheet": "armor_sheet_d",
+    "frame": 6
+  },
+  "amulet_wisdom": {
+    "sheet": "armor_sheet_d",
+    "frame": 7
+  },
+  "amulet_warrior": {
+    "sheet": "armor_sheet_d",
+    "frame": 8
+  },
+  "amulet_phoenix_heart": {
+    "sheet": "armor_sheet_d",
+    "frame": 9
+  },
+  "amulet_balance": {
+    "sheet": "armor_sheet_e",
+    "frame": 0
+  },
+  "amulet_serenity": {
+    "sheet": "armor_sheet_e",
+    "frame": 1
+  },
+  "amulet_endless": {
+    "sheet": "armor_sheet_e",
+    "frame": 2
+  },
+  "armor_dimension": {
+    "sheet": "armor_sheet_e",
+    "frame": 3
+  },
+  "armor_forgotten": {
+    "sheet": "armor_sheet_e",
+    "frame": 4
+  },
+  "armor_nebula": {
+    "sheet": "armor_sheet_e",
+    "frame": 5
+  },
+  "armor_creator": {
+    "sheet": "armor_sheet_e",
+    "frame": 6
+  },
+  "armor_guardian": {
+    "sheet": "armor_sheet_e",
+    "frame": 7
+  },
+  "armor_iron_clad": {
+    "sheet": "armor_sheet_e",
+    "frame": 8
+  },
+  "armor_silken": {
+    "sheet": "armor_sheet_e",
+    "frame": 9
+  },
+  "ring_dimension": {
+    "sheet": "armor_sheet_f",
+    "frame": 0
+  },
+  "ring_eternal": {
+    "sheet": "armor_sheet_f",
+    "frame": 1
+  },
+  "ring_galaxy": {
+    "sheet": "armor_sheet_f",
+    "frame": 2
+  },
+  "ring_creator": {
+    "sheet": "armor_sheet_f",
+    "frame": 3
+  },
+  "ring_iron": {
+    "sheet": "armor_sheet_f",
+    "frame": 4
+  },
+  "ring_emerald": {
+    "sheet": "armor_sheet_f",
+    "frame": 5
+  },
+  "ring_topaz": {
+    "sheet": "armor_sheet_f",
+    "frame": 6
+  },
+  "amulet_dimension": {
+    "sheet": "armor_sheet_f",
+    "frame": 7
+  },
+  "amulet_forgotten": {
+    "sheet": "armor_sheet_f",
+    "frame": 8
+  },
+  "amulet_nebula": {
+    "sheet": "armor_sheet_f",
+    "frame": 9
+  },
+  "amulet_creator": {
+    "sheet": "armor_sheet_g",
+    "frame": 0
+  },
+  "amulet_iron_will": {
+    "sheet": "armor_sheet_g",
+    "frame": 1
+  },
+  "amulet_traveler": {
+    "sheet": "armor_sheet_g",
+    "frame": 2
+  },
+  "armor_eden": {
+    "sheet": "armor_sheet_g",
+    "frame": 3
+  },
+  "armor_deity": {
+    "sheet": "armor_sheet_g",
+    "frame": 4
+  },
+  "armor_chrono": {
+    "sheet": "armor_sheet_g",
+    "frame": 5
+  },
+  "armor_oneness": {
+    "sheet": "armor_sheet_g",
+    "frame": 6
+  },
+  "ring_eden": {
+    "sheet": "armor_sheet_g",
+    "frame": 7
+  },
+  "ring_deity": {
+    "sheet": "armor_sheet_g",
+    "frame": 8
+  },
+  "ring_chrono": {
+    "sheet": "armor_sheet_g",
+    "frame": 9
+  },
+  "ring_oneness": {
+    "sheet": "armor_sheet_h",
+    "frame": 0
+  },
+  "amulet_eden": {
+    "sheet": "armor_sheet_h",
+    "frame": 1
+  },
+  "amulet_deity": {
+    "sheet": "armor_sheet_h",
+    "frame": 2
+  },
+  "amulet_chrono": {
+    "sheet": "armor_sheet_h",
+    "frame": 3
+  },
+  "amulet_oneness": {
+    "sheet": "armor_sheet_h",
+    "frame": 4
+  },
+  "armor_padded": {
+    "sheet": "armor_sheet_h",
+    "frame": 5
+  },
+  "armor_brigantine": {
+    "sheet": "armor_sheet_h",
+    "frame": 6
+  },
+  "ring_silver": {
+    "sheet": "armor_sheet_h",
+    "frame": 7
+  },
+  "ring_gold": {
+    "sheet": "armor_sheet_h",
+    "frame": 8
+  },
+  "ring_amethyst": {
+    "sheet": "armor_sheet_h",
+    "frame": 9
+  },
+  "ring_ruby": {
+    "sheet": "armor_sheet_i",
+    "frame": 0
+  },
+  "amulet_clarity": {
+    "sheet": "armor_sheet_i",
+    "frame": 1
+  },
+  "amulet_endurance": {
+    "sheet": "armor_sheet_i",
+    "frame": 2
+  },
+  "amulet_focus_v2": {
+    "sheet": "armor_sheet_i",
+    "frame": 3
+  },
+  "amulet_void_eye": {
+    "sheet": "armor_sheet_i",
+    "frame": 4
+  },
+  "armor_multiverse": {
+    "sheet": "armor_sheet_i",
+    "frame": 5
+  },
+  "armor_author": {
+    "sheet": "armor_sheet_i",
+    "frame": 6
+  },
+  "armor_truth": {
+    "sheet": "armor_sheet_i",
+    "frame": 7
+  },
+  "armor_source": {
+    "sheet": "armor_sheet_i",
+    "frame": 8
+  },
+  "ring_multiverse": {
+    "sheet": "armor_sheet_i",
+    "frame": 9
+  },
+  "ring_author": {
+    "sheet": "armor_sheet_j",
+    "frame": 0
+  },
+  "ring_truth": {
+    "sheet": "armor_sheet_j",
+    "frame": 1
+  },
+  "ring_source": {
+    "sheet": "armor_sheet_j",
+    "frame": 2
+  },
+  "amulet_multiverse": {
+    "sheet": "armor_sheet_j",
+    "frame": 3
+  },
+  "amulet_author": {
+    "sheet": "armor_sheet_j",
+    "frame": 4
+  },
+  "amulet_truth": {
+    "sheet": "armor_sheet_j",
+    "frame": 5
+  },
+  "amulet_source": {
+    "sheet": "armor_sheet_j",
+    "frame": 6
+  },
+  "armor_dawn": {
+    "sheet": "armor_sheet_j",
+    "frame": 7
+  },
+  "armor_dusk": {
+    "sheet": "armor_sheet_j",
+    "frame": 8
+  },
+  "armor_hellfire": {
+    "sheet": "armor_sheet_j",
+    "frame": 9
+  },
+  "armor_glacial": {
+    "sheet": "armor_sheet_k",
+    "frame": 0
+  },
+  "ring_dawn": {
+    "sheet": "armor_sheet_k",
+    "frame": 1
+  },
+  "ring_blood": {
+    "sheet": "armor_sheet_k",
+    "frame": 2
+  },
+  "ring_celestial": {
+    "sheet": "armor_sheet_k",
+    "frame": 3
+  },
+  "ring_phantom": {
+    "sheet": "armor_sheet_k",
+    "frame": 4
+  },
+  "amulet_dawn": {
+    "sheet": "armor_sheet_k",
+    "frame": 5
+  },
+  "amulet_thunder": {
+    "sheet": "armor_sheet_k",
+    "frame": 6
+  },
+  "amulet_void_lord": {
+    "sheet": "armor_sheet_k",
+    "frame": 7
+  },
+  "amulet_zenith": {
+    "sheet": "armor_sheet_k",
+    "frame": 8
+  }
+}

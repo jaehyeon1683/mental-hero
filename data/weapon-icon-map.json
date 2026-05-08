@@ -1,0 +1,182 @@
+{
+  "wood_sword": {
+    "sheet": "weapon_sheet_a",
+    "frame": 0
+  },
+  "iron_sword": {
+    "sheet": "weapon_sheet_a",
+    "frame": 1
+  },
+  "steel_sword": {
+    "sheet": "weapon_sheet_a",
+    "frame": 2
+  },
+  "magic_sword": {
+    "sheet": "weapon_sheet_a",
+    "frame": 3
+  },
+  "legend_sword": {
+    "sheet": "weapon_sheet_a",
+    "frame": 4
+  },
+  "wood_axe": {
+    "sheet": "weapon_sheet_a",
+    "frame": 5
+  },
+  "iron_axe": {
+    "sheet": "weapon_sheet_a",
+    "frame": 6
+  },
+  "battle_axe": {
+    "sheet": "weapon_sheet_a",
+    "frame": 7
+  },
+  "rune_axe": {
+    "sheet": "weapon_sheet_a",
+    "frame": 8
+  },
+  "earth_axe": {
+    "sheet": "weapon_sheet_a",
+    "frame": 9
+  },
+  "wood_spear": {
+    "sheet": "weapon_sheet_b",
+    "frame": 0
+  },
+  "iron_spear": {
+    "sheet": "weapon_sheet_b",
+    "frame": 1
+  },
+  "halberd": {
+    "sheet": "weapon_sheet_b",
+    "frame": 2
+  },
+  "spirit_spear": {
+    "sheet": "weapon_sheet_b",
+    "frame": 3
+  },
+  "void_spear": {
+    "sheet": "weapon_sheet_b",
+    "frame": 4
+  },
+  "wood_staff": {
+    "sheet": "weapon_sheet_b",
+    "frame": 5
+  },
+  "crystal_staff": {
+    "sheet": "weapon_sheet_b",
+    "frame": 6
+  },
+  "arcane_staff": {
+    "sheet": "weapon_sheet_b",
+    "frame": 7
+  },
+  "stardust_staff": {
+    "sheet": "weapon_sheet_b",
+    "frame": 8
+  },
+  "cosmic_staff": {
+    "sheet": "weapon_sheet_b",
+    "frame": 9
+  },
+  "wood_bow": {
+    "sheet": "weapon_sheet_c",
+    "frame": 0
+  },
+  "compound_bow": {
+    "sheet": "weapon_sheet_c",
+    "frame": 1
+  },
+  "elven_bow": {
+    "sheet": "weapon_sheet_c",
+    "frame": 2
+  },
+  "moon_bow": {
+    "sheet": "weapon_sheet_c",
+    "frame": 3
+  },
+  "phoenix_bow": {
+    "sheet": "weapon_sheet_c",
+    "frame": 4
+  },
+  "wood_dagger": {
+    "sheet": "weapon_sheet_c",
+    "frame": 5
+  },
+  "iron_dagger": {
+    "sheet": "weapon_sheet_c",
+    "frame": 6
+  },
+  "venom_dagger": {
+    "sheet": "weapon_sheet_c",
+    "frame": 7
+  },
+  "shadow_dagger": {
+    "sheet": "weapon_sheet_c",
+    "frame": 8
+  },
+  "infinity_dagger": {
+    "sheet": "weapon_sheet_c",
+    "frame": 9
+  },
+  "wood_hammer": {
+    "sheet": "weapon_sheet_d",
+    "frame": 0
+  },
+  "iron_hammer": {
+    "sheet": "weapon_sheet_d",
+    "frame": 1
+  },
+  "warhammer": {
+    "sheet": "weapon_sheet_d",
+    "frame": 2
+  },
+  "thunder_hammer": {
+    "sheet": "weapon_sheet_d",
+    "frame": 3
+  },
+  "creator_hammer": {
+    "sheet": "weapon_sheet_d",
+    "frame": 4
+  },
+  "wood_wand": {
+    "sheet": "weapon_sheet_d",
+    "frame": 5
+  },
+  "crystal_wand": {
+    "sheet": "weapon_sheet_d",
+    "frame": 6
+  },
+  "rune_wand": {
+    "sheet": "weapon_sheet_d",
+    "frame": 7
+  },
+  "moonlight_wand": {
+    "sheet": "weapon_sheet_d",
+    "frame": 8
+  },
+  "starlight_wand": {
+    "sheet": "weapon_sheet_d",
+    "frame": 9
+  },
+  "wood_shield": {
+    "sheet": "weapon_shields",
+    "frame": 0
+  },
+  "iron_shield": {
+    "sheet": "weapon_shields",
+    "frame": 1
+  },
+  "knight_shield": {
+    "sheet": "weapon_shields",
+    "frame": 2
+  },
+  "aegis_shield": {
+    "sheet": "weapon_shields",
+    "frame": 3
+  },
+  "infinity_shield": {
+    "sheet": "weapon_shields",
+    "frame": 4
+  }
+}
